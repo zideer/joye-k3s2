@@ -9,11 +9,11 @@ export default {
   summary:
     '夏至这天，白天最长。爷爷又量了一次佳宜的影子：十四厘米，春分时是六十六厘米。蝉在树上叫了一整天，豆豆趴在地砖上吐舌头。晚上七点，天还亮着，佳宜请求晚一点睡。',
   cover: {
-    src: '',
+    src: 'images/stories/28.webp',
     alt: '夏至傍晚的阳台，佳宜坐在小凳上，爷爷摇着蒲扇，窗外天还没黑，楼下亮起第一盏灯，脚边一只小狗趴着',
     description:
       '六月傍晚的阳台，天还是浅蓝的，西边有一层橘色的光。佳宜穿短袖短裤，坐在小竹凳上，膝上放着一块西瓜皮；爷爷坐在旁边的马扎上，手里摇着一把旧蒲扇。栏杆上摆着几盆绿植，向日葵的花苞已经鼓得很大。脚边，白色卷毛的小狗摊在凉席上，舌头伸出来。楼下第一盏路灯亮起来了。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a balcony at dusk on the summer solstice, sky still pale blue with a band of orange in the west. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, short sleeves and shorts), sits on a small bamboo stool with a watermelon rind on her lap. Her grandfather sits on a folding stool waving an old palm-leaf fan. Potted plants along the railing, a sunflower bud swollen and ready. A small white curly poodle sprawls on a mat with its tongue out. The first street lamp below is just lit. No text, no letters, no words anywhere. 4:3 composition, drowsy summer mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a balcony at dusk on the summer solstice, sky still pale blue with a band of orange in the west. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, short sleeves and shorts), sits on a small bamboo stool with a watermelon rind on her lap. Her grandfather sits on a folding stool waving an old palm-leaf fan. Potted plants along the railing, a sunflower bud swollen and ready. A small white curly poodle sprawls on a mat with its tongue out. The first street lamp below is just lit. No text, no letters, no words anywhere. 4:3 composition, drowsy summer mood, high quality.`
   },
   body: [
     '六月二十一日，夏至。',

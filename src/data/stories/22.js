@@ -9,11 +9,11 @@ export default {
   summary:
     '五月末的一个下午，米老师在钢琴上弹了一首从没听过的歌。她说，这首歌叫《凤凰花开的路口》。凤凰花开在南方六月，我们这里没有那种树。可是李文允听出，歌里有一个地方是往上飞的。',
   cover: {
-    src: '',
+    src: 'images/stories/22.webp',
     alt: '午后空荡的教室，米老师坐在一架旧钢琴前弹奏，孩子们围坐在她周围的地垫上，窗外是五月底明亮的光',
     description:
       '五月末午后的教室，窗帘被风轻轻掀起。一架深棕色的立式钢琴靠墙放着，米老师坐在琴凳上，背微侧，手指落在琴键上，高马尾垂在肩后。孩子们盘腿坐在地垫上围成半圈：佳宜在最前面，双手放在膝盖上；李文允闭着眼睛；杜一菲抱着画本；张申浦第一次坐得笔直。窗外的光很亮，照在木地板上。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May afternoon, curtains lifted by a breeze. A young teacher Miss Mi (high ponytail, cream knit cardigan, sunflower pin) sits at an old dark-brown upright piano, fingers on the keys, seen from the side. Children sit cross-legged on floor mats in a half circle: in front, a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow shirt) with hands on her knees; a quiet boy in a navy cardigan with eyes closed; a girl with a bob haircut hugging a sketchbook; a boy in an orange cape sitting unusually straight. Bright window light on wooden floor. No text, no letters, no words anywhere. 4:3 composition, hushed emotional mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May afternoon, curtains lifted by a breeze. A young teacher Miss Mi (high ponytail, cream knit cardigan, sunflower pin) sits at an old dark-brown upright piano, fingers on the keys, seen from the side. Children sit cross-legged on floor mats in a half circle: in front, a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow shirt) with hands on her knees; a quiet boy in a navy cardigan with eyes closed; a girl with a bob haircut hugging a sketchbook; a boy in an orange cape sitting unusually straight. Bright window light on wooden floor. No text, no letters, no words anywhere. 4:3 composition, hushed emotional mood, high quality.`
   },
   body: [
     '五月二十六日，星期二下午。',

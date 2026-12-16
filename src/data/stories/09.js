@@ -9,11 +9,11 @@ export default {
   summary:
     '春分这天，白天和黑夜一样长。米老师带来一篮鸡蛋，让大家把它立起来；爷爷在校门口用卷尺量佳宜的影子，六十六厘米。他说，等到夏至再量一次，你就知道太阳爬得多高了。',
   cover: {
-    src: '',
+    src: 'images/stories/09.webp',
     alt: '幼儿园活动室的地板上，几个孩子趴着屏住呼吸，中间一只鸡蛋稳稳立着，佳宜双手离开鸡蛋，眼睛睁得圆圆的',
     description:
       '幼儿园活动室，浅色木地板。一只鸡蛋立在桌面上，周围用铅笔画了几道浅浅的记号。佳宜跪坐着，两只手刚刚松开，悬在半空，脸上是想笑又不敢笑的表情。旁边张申浦撅着嘴，面前倒着两只鸡蛋；李文允安静地坐着，双手扶着另一只蛋。窗外春分的光线柔和，照在地板上一长条。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a bright kindergarten activity room with pale wooden floor. A single raw egg stands upright on the floor, tiny pencil marks around it. A 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater) kneels with her hands just released, hovering in the air, cheeks puffed, trying not to laugh or breathe. A boy in an orange cape pouts at two fallen eggs; a quiet boy in a navy cardigan steadies another egg with both hands. A girl with a bob haircut sketches in a notebook. Soft spring sunlight in a long stripe across the floor. No text, no letters, no words anywhere. 4:3 composition, playful tense mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a bright kindergarten activity room with pale wooden floor. A single raw egg stands upright on the floor, tiny pencil marks around it. A 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater) kneels with her hands just released, hovering in the air, cheeks puffed, trying not to laugh or breathe. A boy in an orange cape pouts at two fallen eggs; a quiet boy in a navy cardigan steadies another egg with both hands. A girl with a bob haircut sketches in a notebook. Soft spring sunlight in a long stripe across the floor. No text, no letters, no words anywhere. 4:3 composition, playful tense mood, high quality.`
   },
   body: [
     '三月二十日，春分。',

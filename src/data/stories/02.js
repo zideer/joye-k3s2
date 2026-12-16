@@ -9,11 +9,11 @@ export default {
   summary:
     '妈妈真的抱回一个纸箱。箱盖上扎着几个透气孔，里面缩着两只侏儒兔：一只米白，一只奶茶色。佳宜给它们起名叫珍珠和奶茶，连起来就是“珍珠奶茶”。第一夜，客厅里响起轻轻的一声“咚咚”。',
   cover: {
-    src: '',
+    src: 'images/stories/02.webp',
     alt: '客厅的木地板上，一个打开的纸箱，两只小侏儒兔探出头，一只米白一只奶茶色，佳宜跪坐在旁边，小狗豆豆在稍远处趴着看',
     description:
       '傍晚的客厅，暖黄色的灯光。纸箱放在木地板中央，箱盖上扎着几个小孔。一只米白色的小侏儒兔先探出半个头，另一只奶茶色的紧挨着它，两只耳朵短短圆圆。佳宜跪坐在旁边，双手放在膝盖上，眼睛睁得很亮；稍远处，白色卷毛的泰迪狗豆豆趴着，不敢动。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, cozy Chinese living room in early spring evening, warm lamp light. A cardboard box with small air holes sits on a wooden floor; two tiny baby dwarf rabbits peek out — one creamy white, one milk-tea brown with a slightly darker nose. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, cream sweater, mustard-yellow backpack set aside), kneels with her hands on her knees, eyes wide with wonder. A small white curly-haired toy poodle with orange patches lies far away, chin on the floor, watching quietly. Bamboo plant shadow on the wall, soft dusk blue window. No text, no letters, no words anywhere. 4:3 composition, tender storytelling mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, cozy Chinese living room in early spring evening, warm lamp light. A cardboard box with small air holes sits on a wooden floor; two tiny baby dwarf rabbits peek out — one creamy white, one milk-tea brown with a slightly darker nose. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, cream sweater, mustard-yellow backpack set aside), kneels with her hands on her knees, eyes wide with wonder. A small white curly-haired toy poodle with orange patches lies far away, chin on the floor, watching quietly. Bamboo plant shadow on the wall, soft dusk blue window. No text, no letters, no words anywhere. 4:3 composition, tender storytelling mood, high quality.`
   },
   body: [
     '妈妈说过，礼物在路上。',

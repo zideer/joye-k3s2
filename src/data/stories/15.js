@@ -9,11 +9,11 @@ export default {
   summary:
     '谷雨这天，雨从早下到晚。爷爷说，这是春天最后一个节气，雨生百谷。阳台上那颗埋了三十九天的向日葵种子，终于顶开土，戴着它的种壳帽子出来了。',
   cover: {
-    src: '',
+    src: 'images/stories/15.webp',
     alt: '雨天的阳台，花盆的湿土上顶出一棵小小的向日葵芽，还戴着种壳，佳宜蹲在旁边，爷爷举着旧伞替她挡雨',
     description:
       '四月末的阳台，下着细雨。一只陶土花盆里，湿黑的土上冒出一棵小小的向日葵芽，两片圆叶还没完全张开，头顶上还扣着裂开一半的种壳。佳宜穿薄外套，蹲在花盆前，一只手撑着膝盖，眼睛离芽很近。爷爷站在她身后，举着一把旧伞，把伞面偏向她。栏杆外是被雨洗过的城市，灰蓝色。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small apartment balcony in late April during gentle rain. In a terracotta pot, a tiny sunflower sprout pushes out of wet dark soil, two round cotyledons half open, still wearing a cracked seed shell like a little hat. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, light cardigan), squats close, chin near her knees, eyes wide. Her grandfather (old flat cap, olive-green jacket) stands behind holding an old umbrella tilted over her. Wet railing, grey-blue city beyond, water drops on leaves, another pot with beans. No text, no letters, no words anywhere. 4:3 composition, tender rainy mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small apartment balcony in late April during gentle rain. In a terracotta pot, a tiny sunflower sprout pushes out of wet dark soil, two round cotyledons half open, still wearing a cracked seed shell like a little hat. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, light cardigan), squats close, chin near her knees, eyes wide. Her grandfather (old flat cap, olive-green jacket) stands behind holding an old umbrella tilted over her. Wet railing, grey-blue city beyond, water drops on leaves, another pot with beans. No text, no letters, no words anywhere. 4:3 composition, tender rainy mood, high quality.`
   },
   body: [
     '谷雨那天，雨下了一整天。',

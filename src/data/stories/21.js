@@ -9,11 +9,11 @@ export default {
   summary:
     '小满这天，爷爷带佳宜坐两站公交，去看城郊的麦田。麦子已经灌了浆，可还没有满，掐开一粒，里面是牛奶一样的白水。爷爷说：小满就是差一点点，差一点点也很好。',
   cover: {
-    src: '',
+    src: 'images/stories/21.webp',
     alt: '小满时节的麦田边，爷爷蹲着，佳宜手里举着一根麦穗，麦浪一直铺到天边，远处有电线杆和几幢矮房',
     description:
       '五月的城郊麦田，麦子已经抽穗，绿里透出一点浅黄，一直铺到天边。田埂上，爷爷戴着旧鸭舌帽、穿军绿色外套，蹲着，手里捏着一粒掐开的麦子。佳宜站在旁边，举着一根麦穗，逆着光，麦芒亮得像细细的金线。天上有大朵白云，远处几根电线杆和矮房的屋顶。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a wheat field on the outskirts of a Chinese city in late May. Wheat has headed out, green turning faintly gold, stretching to the horizon. On the field ridge, a grandfather in an old flat cap and olive-green jacket squats holding a split grain; a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow shirt), stands holding up one wheat ear, backlit, awns glowing like thin golden threads. Big white clouds, distant utility poles and low rooftops, wind moving the field in waves. No text, no letters, no words anywhere. 4:3 composition, open peaceful mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a wheat field on the outskirts of a Chinese city in late May. Wheat has headed out, green turning faintly gold, stretching to the horizon. On the field ridge, a grandfather in an old flat cap and light olive-green cotton shirt with rolled sleeves squats holding a split grain; a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow shirt), stands holding up one wheat ear, backlit, awns glowing like thin golden threads. Big white clouds, distant utility poles and low rooftops, wind moving the field in waves. No text, no letters, no words anywhere. 4:3 composition, open peaceful mood, high quality.`
   },
   body: [
     '五月二十一日，小满。',

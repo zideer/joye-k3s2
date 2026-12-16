@@ -9,12 +9,11 @@ export default {
   summary:
     '毕业典礼之后的星期一，我们回幼儿园拿自己的东西。桌椅摞在墙角，柜子全开着，墙上一排排的画取下来，只留下浅黄色的胶带印。倒计时的最后一格是空的。方嘉桐把表格撕下来，胶带印留在了墙上。米老师蹲下来和佳宜说了几句，然后站在教室门口说：“我不送你们到门口。”',
   cover: {
-    src: '',
+    src: 'images/stories/33.webp',
     alt: '搬空的大班教室：桌椅摞在墙角，墙上留着一排浅黄色的胶带印，阳光从窗户照进来落在地板上',
     description:
       '画面是一间搬空的教室。桌椅整齐地摞在墙边，柜门全部开着，里面空空的。墙上的画都取下来了，只留下几个浅浅的胶带印和一块没被晒到的白墙。阳光从窗户斜进来，在地板上铺出明亮的格子。门口站着一个扎马尾的老师。',
-    prompt:
-      '儿童绘本插画风格，空荡荡的幼儿园大班教室，桌椅摞在墙角，柜门敞开，墙上残留浅色胶带印与方形的浅痕，阳光透过玻璃窗在地板上投出明亮的窗格，空气中有细小浮尘，安静、微凉、离别感，柔和水彩质感，无文字。'
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, an empty kindergarten senior-class classroom after graduation. Small tables and chairs are stacked neatly against the wall, cabinet doors all stand open and empty, the children's drawings have been taken down from the walls leaving faint yellow tape marks and a pale rectangle of unfaded wall. Bright summer sunlight slants through the window, laying luminous window-pane shapes across the wooden floor, tiny dust motes floating in the air. At the classroom doorway stands a young teacher with a high ponytail and cream knit cardigan, looking back quietly. Quiet, cool, bittersweet farewell mood, soft watercolor texture. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '毕业典礼之后的第一个星期一，我们回幼儿园拿东西。',

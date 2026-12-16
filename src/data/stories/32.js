@@ -9,12 +9,11 @@ export default {
   summary:
     '六月二十七日，大一班毕业典礼。园长一个一个念名字，颁发毕业证书；三十五个孩子站成三排，唱完了那首练了两个月的歌。娜塔莎老师把“凤凰花”唱成了“凤凰发”，全场笑了一下；张申浦唱到一半哭了，可是没有停。最后一句唱完，礼堂里静了两三秒，然后掌声起了很久。佳宜在校门口看见奶奶站在树底下，奶奶说：“我听见了。”',
   cover: {
-    src: '',
+    src: 'images/stories/32.webp',
     alt: '幼儿园礼堂的舞台：三十五个孩子站成三排唱歌，一束暖光照在他们身上，台侧站着一位扎马尾的老师',
     description:
       '画面是礼堂的舞台。三十五个孩子站成三排，穿白裙子、白衬衫和浅色的衣服，仰着脸唱。舞台的暖光从上方打下来，把每个人的头发照出一圈金边。台侧站着一位扎高高马尾的老师，双手抬起做指挥的姿势。台下是模糊的家长席，一片亮着的手机屏幕。',
-    prompt:
-      '儿童绘本插画风格，幼儿园礼堂舞台，三排小孩子合唱，穿白色与浅色衣裙，舞台暖黄色聚光灯自上而下，孩子们头发有金色轮廓光，台侧一位马尾女老师正在指挥，台下观众席虚化、手机屏幕点点亮光，情感饱满而温柔，颗粒质感，无文字。'
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage on graduation day in early summer. Thirty-five children stand in three rows singing, wearing white dresses, white shirts and pale-colored summer clothes, faces lifted upward; in the middle of the front row, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, white shirt and light-blue skirt with a fine lace hem), sings with her whole heart. Warm golden stage light pours down from above, rimming every child's hair with gold. At the side of the stage, a young teacher with a high ponytail raises both hands conducting. The blurred audience below holds up glowing phone screens. Emotional, gentle, luminous mood, soft grain texture. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十七日。那天的天亮得特别早。',

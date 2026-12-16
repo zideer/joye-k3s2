@@ -9,11 +9,11 @@ export default {
   summary:
     '父亲节这天，佳宜用纸筒做了一个红白相间的接力棒，写上“爸爸的一棒”。在小区楼下，爸爸一个人跑了前三棒，把最后一棒交给她。爸爸说，他小时候也跑最后一棒，也掉过棒。',
   cover: {
-    src: '',
+    src: 'images/stories/27.webp',
     alt: '小区楼下的空地，爸爸一个人跑着，手里握着纸做的接力棒，佳宜在前面伸手等着接棒，一只小狗在后面追',
     description:
       '六月傍晚的小区空地，地砖被夕阳染成暖色，一边有香樟树和健身器材。爸爸穿浅蓝T恤、短裤，弯着腰把一根纸做的红白接力棒拍到佳宜张开的掌心里。佳宜穿运动鞋、橙色短袖，一只手往后伸，掌心朝上，脸上很认真。白色卷毛的小狗在后面追着跑，耳朵飞起来。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a residential courtyard in June at golden hour, warm light on paving stones, camphor trees and simple outdoor gym equipment. A young father in a light-blue t-shirt and shorts bends to place a handmade red-and-white paper relay baton into an open palm. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, orange t-shirt, sneakers, paper bib) reaches one hand back, palm up, face very serious. A small white curly poodle runs behind them, ears flying. Long shadows, joyful summer mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a residential courtyard in June at golden hour, warm light on paving stones, camphor trees and simple outdoor gym equipment. A young father in a light-blue t-shirt and shorts bends to place a handmade red-and-white paper relay baton into an open palm. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, orange t-shirt, sneakers, paper bib) reaches one hand back, palm up, face very serious. A small white curly poodle runs behind them, ears flying. Long shadows, joyful summer mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十一日，父亲节。',

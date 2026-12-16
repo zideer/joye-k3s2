@@ -9,11 +9,11 @@ export default {
   summary:
     '雨水节气里，雨从夜里一直下到早上。走廊的墙上爬着一只蜗牛，壳像一小盘拧紧的毛线，触角顶上有眼睛。娜塔莎老师教大家说 snail，杜一菲把它画进画本。午睡醒来，墙上多了一条银亮的爬痕。',
   cover: {
-    src: '',
+    src: 'images/stories/04.webp',
     alt: '雨天幼儿园走廊的白墙上，一只褐色蜗牛慢慢往上爬，身后留下一道银亮的痕迹，几个孩子蹲在旁边看，杜一菲抱着画本',
     description:
       '雨天的幼儿园走廊，白墙上有细密的水汽。一只褐色蜗牛贴在墙面上，壳上的纹路一圈一圈，两根触角伸得很长。佳宜和杜一菲、张申浦蹲在墙边，仰头看；杜一菲抱着画本，铅笔停在纸上。走廊尽头是被雨雾糊住的窗，外面的树绿得发亮。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, rainy day in a kindergarten corridor in Suzhou. On a white wall with faint moisture, a small brown snail climbs slowly, leaving a thin silver trail, its two tentacles stretched out. Three Chinese children squat nearby looking up: a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), a quiet girl with a chin-length bob and a pea-green clip holding a sketchbook and pencil, and a boy in an orange cape. At the end of the corridor, a rain-blurred window, wet green leaves glowing outside. Cool grey-blue light with warm skin tones. No text, no letters, no words anywhere. 4:3 composition, quiet curious mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, rainy day in a kindergarten corridor in Suzhou. On a white wall with faint moisture, a small brown snail climbs slowly, leaving a thin silver trail, its two tentacles stretched out. Three Chinese children squat nearby looking up: a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), a quiet girl with a chin-length bob and a pea-green clip holding a sketchbook and pencil, and a boy in an orange cape. At the end of the corridor, a rain-blurred window, wet green leaves glowing outside. Cool grey-blue light with warm skin tones. No text, no letters, no words anywhere. 4:3 composition, quiet curious mood, high quality.`
   },
   body: [
     '雨是从半夜开始下的。',

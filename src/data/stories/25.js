@@ -9,11 +9,11 @@ export default {
   summary:
     '芒种这天，爷爷在阳台上收了一把小葱，又种下新的葱根。他说，芒种就是一边收、一边种。佳宜在幼儿园的桂花树旁边，悄悄埋下一粒豆子，米老师说：以后你回来，看它。',
   cover: {
-    src: '',
+    src: 'images/stories/25.webp',
     alt: '六月的阳台，爷爷蹲在花盆前剪小葱，佳宜捧着一小把刚剪下的葱，向日葵长到窗台高，叶子大大的',
     description:
       '六月初的阳台，阳光很足。几个长条花盆排成一排，里面是绿油油的小葱和几棵苋菜。爷爷戴旧鸭舌帽、穿军绿外套，蹲着，手里拿着一把小剪刀剪葱。佳宜蹲在旁边，双手捧着一小把刚剪下的葱，葱白上还带着泥。旁边的花盆里，一棵向日葵已经长到窗台高，叶子巴掌大。地上放着一个小水壶。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny balcony in early June. Rectangular planter boxes in a row with green scallions and a few amaranth plants. A grandfather in an old flat cap and olive-green jacket squats with small scissors, cutting scallions. Beside him, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, short-sleeve shirt), holds a small bunch of freshly cut scallions with soil still on the white roots. A sunflower grown to windowsill height with palm-sized leaves. A small watering can on the floor, bright summer light. No text, no letters, no words anywhere. 4:3 composition, fresh lively mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny balcony in early June. Rectangular planter boxes in a row with green scallions and a few amaranth plants. A grandfather in an old flat cap and olive-green short-sleeved shirt squats with small scissors, cutting scallions. Beside him, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, short-sleeve shirt), holds a small bunch of freshly cut scallions with soil still on the white roots. A sunflower grown to windowsill height with palm-sized leaves. A small watering can on the floor, bright summer light. No text, no letters, no words anywhere. 4:3 composition, fresh lively mood, high quality.`
   },
   body: [
     '六月五日，芒种。',

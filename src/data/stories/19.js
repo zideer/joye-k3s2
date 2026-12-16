@@ -9,11 +9,11 @@ export default {
   summary:
     '母亲节这天，佳宜画了一张巴掌大的小画，偷偷塞进妈妈深红色围裙的口袋。晚上妈妈回来，眼睛红红的，说今天有个顾客问她：你口袋里是什么？',
   cover: {
-    src: '',
+    src: 'images/stories/19.webp',
     alt: '傍晚的玄关，妈妈还穿着深红色围裙，从口袋里掏出一张巴掌大的画，低头看着，佳宜站在旁边仰头，奶奶在厨房门口笑',
     description:
       '傍晚的玄关，灯刚打开。妈妈穿深红色工作围裙、白衬衫，一手提布袋，一手从围裙口袋里抽出一张小小的画纸——画上是一个站在灯下、手里托着一袋花生的人。她低头看，眼睛有点红。佳宜穿家居服，仰着头看她，两只手背在身后。奶奶在厨房门口，围裙上还有面粉。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the entryway of a Chinese apartment in the evening, warm ceiling light just switched on. A mother in a dark-red work apron over a white shirt holds a tiny palm-sized drawing pulled from her apron pocket; the drawing shows a figure under a lamp holding a small bag of peanuts. She looks down at it, eyes glistening. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, home clothes), stands looking up at her, hands hidden behind her back. A grandmother appears at the kitchen doorway dusted with flour, smiling. Shoes by the door, a small dog peeking. No text, no letters, no words anywhere except childlike scribbles. 4:3 composition, quiet moving mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the entryway of a Chinese apartment in the evening, warm ceiling light just switched on. A mother in a dark-red work apron over a white shirt holds a tiny palm-sized drawing pulled from her apron pocket; the drawing shows a figure under a lamp holding a small bag of peanuts. She looks down at it, eyes glistening. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, home clothes), stands looking up at her, hands hidden behind her back. A grandmother appears at the kitchen doorway dusted with flour, smiling. Shoes by the door, a small dog peeking. No text, no letters, no words anywhere except childlike scribbles. 4:3 composition, quiet moving mood, high quality.`
   },
   body: [
     '五月十日，母亲节。',

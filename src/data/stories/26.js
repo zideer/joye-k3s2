@@ -9,11 +9,11 @@ export default {
   summary:
     '毕业照这天，幼儿园借来一箱小小学士服。帽子太大，袖子太长，张申浦把流苏含在嘴里。方嘉桐数了三遍，确认三十五个都在。摄影师说“想一件好玩的事”，佳宜想起珍珠跺脚的样子，笑了。',
   cover: {
-    src: '',
+    src: 'images/stories/26.webp',
     alt: '幼儿园院子里的合影现场，孩子们穿着宽大的黑色小学士服排成三排，米老师站在中间，摄影师在三脚架后面，方嘉桐在最边上抬头数人',
     description:
       '幼儿园院子里的合影现场，阳光明亮。孩子们穿宽大的黑色小小学士服，戴着方形帽子，流苏垂在一边，排成三排站在台阶上。米老师站中间，穿米白开衫，笑得很开；娜塔莎老师在右侧，姜黄色开衫。前面架着三脚架相机和一块白色反光板，摄影师半蹲着。最左边的方嘉桐仰着头，嘴唇动着，像在数人数。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a group photo setup in a kindergarten courtyard, bright June sunlight. Chinese children in oversized black graduation gowns and square caps with tassels stand in three rows on low steps. A teacher with a high ponytail and cream cardigan stands in the middle, smiling widely; a foreign teacher in a mustard cardigan on the right. A camera on a tripod and a white reflector board in front, a photographer squatting. On the far left, a boy in a green gown tilts his head up, lips moving as if counting. Green trees and a slide in the background. No text, no letters, no words anywhere. 4:3 composition, cheerful ceremonial mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a group photo setup in a kindergarten courtyard, bright June sunlight. Chinese children in oversized black graduation gowns and square caps with tassels stand in three rows on low steps. In the front row, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin peeking out under her square cap, round face, big dark eyes), smiles brightly, her gown sleeves a little too long. A teacher with a high ponytail and cream cardigan stands in the middle, smiling widely; a foreign teacher in a mustard cardigan on the right. A camera on a tripod and a white reflector board in front, a photographer squatting. On the far left, a boy in a green gown tilts his head up, lips moving as if counting. Green trees and a slide in the background, summer leaves glowing. No text, no letters, no words anywhere. 4:3 composition, cheerful ceremonial mood, high quality.`
   },
   body: [
     '六月十日，拍毕业照。',

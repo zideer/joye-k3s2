@@ -9,11 +9,11 @@ export default {
   summary:
     '大一班最后一次春游，去太湖边的湿地公园。大巴上全班唱了三遍同一首歌，杜一菲晕车，佳宜把橘子分给她。回程的车里，一半人睡着了，佳宜醒着，一个一个数同学们的后脑勺。',
   cover: {
-    src: '',
+    src: 'images/stories/16.webp',
     alt: '春游的大巴车厢里，孩子们系着安全带唱歌，杜一菲靠着窗闭眼，佳宜递给她一半橘子，窗外是太湖的水光',
     description:
       '一辆春游大巴的车厢，浅蓝色座椅，孩子们两两一排，系着安全带，有的张嘴唱歌，有的举着手。靠窗的位置，杜一菲闭着眼，脸色有点白，怀里抱着画本。佳宜坐在她旁边，把一半剥好的橘子递过去，橘子的白筋还连在瓣上。车窗外是太湖的水光和一大片浅绿的芦苇。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, inside a school bus on a spring field trip. Pale blue seats, children in pairs wearing seat belts, some singing with open mouths, some raising hands. By the window, a quiet girl with a bob haircut and a pea-green hair clip leans back with eyes closed, a sketchbook on her lap, looking a little carsick. Beside her, a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, light-green jacket) offers half a peeled orange, white pith still attached. Outside the window: pale water of a lake, reeds in tender green, soft overcast light. No text, no letters, no words anywhere. 4:3 composition, warm lively mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, inside a school bus on a spring field trip. Pale blue seats, children in pairs wearing seat belts, some singing with open mouths, some raising hands. By the window, a quiet girl with a bob haircut and a pea-green hair clip leans back with eyes closed, a sketchbook on her lap, looking a little carsick. Beside her, a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, light-green jacket) offers half a peeled orange, white pith still attached. Outside the window: pale water of a lake, reeds in tender green, soft overcast light. No text, no letters, no words anywhere. 4:3 composition, warm lively mood, high quality.`
   },
   body: [
     '四月二十五日，春游。',

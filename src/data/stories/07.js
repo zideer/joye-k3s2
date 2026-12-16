@@ -9,11 +9,11 @@ export default {
   summary:
     '妇女节这天，佳宜第一次站在妈妈的柜台外面，看妈妈上班的样子：深红色围裙、一次性手套、一直站着，声音有点哑。晚上，她用压岁钱买的一小支护手霜，被一点点抹在妈妈干裂的手上。',
   cover: {
-    src: '',
+    src: 'images/stories/07.webp',
     alt: '商场坚果柜台前，妈妈穿深红围裙正在称坚果，玻璃柜里一格一格装着花生和开心果，佳宜站在柜台外面仰头看，手里举着一张贺卡',
     description:
       '商场里的坚果柜台，暖黄的灯光。玻璃格子里分装着花生、开心果、腰果，称重秤亮着小屏幕。妈妈穿深红色工作围裙、白衬衫，胸前别着工作牌，戴着透明手套，正低头装袋。柜台外，佳宜穿浅粉色外套，双手举着一张手绘贺卡，仰头看妈妈，眼神认真。背景虚化的商场走廊，灯很亮。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a nut and dried-fruit counter inside a bright Chinese shopping mall. A mother in a dark-red work apron over a white shirt, name badge, clear plastic gloves, leans over a scale weighing peanuts, glass bins of pistachios and cashews behind her, a sealing machine on the counter. Outside the counter, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-pink jacket), holds up a hand-drawn card with both hands and looks up at her mother, eyes serious and tender. Warm yellow counter light, blurred mall corridor with bright ceiling lamps, a few customers far away. No text, no letters, no words anywhere. 4:3 composition, quiet emotional mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a nut and dried-fruit counter inside a bright Chinese shopping mall. A mother in a dark-red work apron over a white shirt, name badge, clear plastic gloves, leans over a scale weighing peanuts, glass bins of pistachios and cashews behind her, a sealing machine on the counter. Outside the counter, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-pink jacket), holds up a hand-drawn card with both hands and looks up at her mother, eyes serious and tender. Warm yellow counter light, blurred mall corridor with bright ceiling lamps, a few customers far away. No text, no letters, no words anywhere. 4:3 composition, quiet emotional mood, high quality.`
   },
   body: [
     '三月八日，星期日。',

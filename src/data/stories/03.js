@@ -9,11 +9,11 @@ export default {
   summary:
     '动画片里的兔子都抱着胡萝卜啃，可是佳宜切好的胡萝卜片，奶茶咬了一口就吐出来，珍珠连闻都不闻。妈妈说，兔子真正需要的是干草。原来喜欢一个东西，不能给它“我以为好的”，要先知道它真正需要什么。',
   cover: {
-    src: '',
+    src: 'images/stories/03.webp',
     alt: '客厅窗边的兔笼前，佳宜蹲着，手里托着一片橘色的胡萝卜，笼子里一只米白兔子转过头不理她，旁边妈妈笑着蹲下来',
     description:
       '周末上午，阳光照进客厅。佳宜蹲在兔笼前，摊开手掌，掌心里放着一片切好的胡萝卜。笼子里，米白色的珍珠把头转向另一边，奶茶色的一只凑近闻了闻。妈妈蹲在她身边，一只手轻轻搭在她背上，笑着说话。笼子里堆着金黄的干草。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny weekend morning in a Chinese apartment living room. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, mustard-yellow sweater), squats in front of a rabbit hutch by the window, holding out one hand with a single slice of orange carrot on her palm, looking a little disappointed. Inside the hutch, a creamy-white dwarf rabbit turns its head away; a milk-tea-brown rabbit leans close to sniff. Her mother (black low ponytail, coral knit cardigan) squats beside her, smiling gently, hand on the girl's back. Golden hay fills the hutch, a water bottle hangs on the wire. Soft spring sunlight, dust motes in the air. No text, no letters, no words anywhere. 4:3 composition, warm humorous mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny weekend morning in a Chinese apartment living room. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, mustard-yellow sweater), squats in front of a rabbit hutch by the window, holding out one hand with a single slice of orange carrot on her palm, looking a little disappointed. Inside the hutch, a creamy-white dwarf rabbit turns its head away; a milk-tea-brown rabbit leans close to sniff. Her mother (black low ponytail, coral knit cardigan) squats beside her, smiling gently, hand on the girl's back. Golden hay fills the hutch, a water bottle hangs on the wire. Soft spring sunlight, dust motes in the air. No text, no letters, no words anywhere. 4:3 composition, warm humorous mood, high quality.`
   },
   body: [
     '星期六，天晴了。',

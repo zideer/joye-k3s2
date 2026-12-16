@@ -9,11 +9,11 @@ export default {
   summary:
     '端午这天，奶奶在门上挂艾草，给佳宜系上五彩绳。粽叶的香味飘到客厅，奶茶啃了一口粽叶，被佳宜拦住了。奶奶说，粽子是扔进江里找一个人的，那个故事里，人们最后没有找到他。',
   cover: {
-    src: '',
+    src: 'images/stories/24.webp',
     alt: '端午的厨房，奶奶坐在小凳上包粽子，桌上摆着泡好的糯米、红枣和一叠粽叶，佳宜举着自己包的歪粽子，窗边挂着艾草',
     description:
       '端午上午的厨房，木桌上放着一只搪瓷盆，里面是泡得发亮的糯米，旁边一碗红枣、一叠洗净的粽叶和一卷棉线。奶奶坐在小凳上，花白短发，藏蓝开衫，手里正把粽叶折成漏斗。佳宜站着，举着一个歪歪的、用红线捆着的小粽子，鼻尖上沾了一粒米。门边挂着一束艾草和菖蒲，窗外的光很白。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Duanwu morning. On a wooden table: an enamel basin of glossy soaked glutinous rice, a bowl of red dates, a stack of washed bamboo leaves, a spool of cotton thread. A grandmother with short grey hair and a navy cardigan sits on a low stool folding a leaf into a cone. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green top), holds up a crooked little bundle tied with red thread, a grain of rice stuck on her nose. A bundle of mugwort and sweet flag hangs by the door, bright white window light. No text, no letters, no words anywhere. 4:3 composition, warm festive mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Duanwu morning. On a wooden table: an enamel basin of glossy soaked glutinous rice, a bowl of red dates, a stack of washed bamboo leaves, a spool of cotton thread. A grandmother with short grey hair and a navy short-sleeved blouse sits on a low stool folding a leaf into a cone. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green top), holds up a crooked little bundle tied with red thread, a grain of rice stuck on her nose. A bundle of mugwort and sweet flag hangs by the door, bright white window light. No text, no letters, no words anywhere. 4:3 composition, warm festive mood, high quality.`
   },
   body: [
     '五月三十一日，端午。',

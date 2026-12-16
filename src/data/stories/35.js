@@ -9,12 +9,11 @@ export default {
   summary:
     '七月九日，生日的前一天，阳台上的向日葵开了。爷爷用小推车把花盆推到幼儿园门口，佳宜站在锁着的铁门外，抬头看了看三楼那扇关着的窗。晚上她和杜一菲视频，收到了一幅画；洗澡水里有一股花露水的味道；手腕上的五彩绳印子快要看不见了。睡前她闭着眼睛许了一个愿。明天，她六岁。',
   cover: {
-    src: '',
+    src: 'images/stories/35.webp',
     alt: '夏日的阳台：一株向日葵完全盛开，花瓣金黄，花盘饱满，一个扎辫子的小女孩踮着脚看它，旁边站着戴鸭舌帽的爷爷',
     description:
       '画面是傍晚的阳台。一株向日葵完全开了，花瓣一圈一圈摊开，金黄得发亮，花盘沉甸甸地垂着一点。一个小女孩踮着脚，脸凑得很近。旁边站着一位戴旧鸭舌帽的老爷爷，手里还拿着小铲子，笑得眼睛都眯起来。天空是橘子汽水一样的颜色。',
-    prompt:
-      '儿童绘本插画风格，傍晚阳台上一株盛开的向日葵，金黄色花瓣层层展开，饱满花盘微微低垂，小女孩踮脚凑近看花，老爷爷戴着旧鸭舌帽在旁微笑，背景是橘子色的晚霞与楼房轮廓，温暖、明亮、带告别的温柔感，水彩质感，无文字。'
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a balcony at sunset in midsummer. A tall sunflower in a terracotta pot is fully in bloom, golden petals layered in rings glowing bright, its heavy seed head tilting slightly. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, pale-yellow short-sleeve top and shorts), stands on tiptoe, face close to the flower, eyes full of wonder. Beside her stands her grandfather (grey hair, old flat cap, light olive-green short-sleeved shirt) holding a small garden trowel, smiling so hard his eyes crinkle. Behind them, the sky glows like orange soda, distant apartment rooftops silhouetted. Warm, bright, tender farewell mood, soft watercolor texture. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '七月九日。',

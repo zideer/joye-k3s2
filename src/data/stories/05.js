@@ -9,11 +9,11 @@ export default {
   summary:
     '二月二，龙抬头。理发店排到了门外，奶奶从抽屉最底下翻出一把老推子，在阳台上给爸爸理发。推子咔嚓咔嚓地响，头发落在报纸上，像一小窝黑色的草。锅里的黄豆也在噼啪地跳，春天就这样被吵醒了。',
   cover: {
-    src: '',
+    src: 'images/stories/05.webp',
     alt: '三月上午的阳台，爸爸披着旧床单坐在小凳上，奶奶拿着老式手动推子给他理发，佳宜捧着装黄豆的小碗在旁边看，脚边躺着一只泰迪狗',
     description:
       '初春的阳台，阳光斜斜地照进来。爸爸披着一块米色旧床单坐在小木凳上，脖子上围一条毛巾，表情有点紧张。奶奶站在他身后，花白短发、藏蓝色开衫，手里握着一把银色的老式手动推子。佳宜穿着黄毛衣，捧一只小白碗，碗里是炒得金黄的黄豆。脚边趴着白色卷毛的泰迪狗，仰头看推子。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny balcony in early March, a Chinese apartment. A young father in a light-blue hoodie sits on a small wooden stool with an old cream bedsheet draped over his shoulders, a towel around his neck, slightly nervous expression. Behind him, a grandmother with short grey hair, navy knit cardigan, holds a vintage silver manual hair clipper. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), holds a small white bowl of golden roasted soybeans and watches with delight. A small white curly poodle with orange patches lies at their feet looking up. Potted scallions and a sunflower seedling on the balcony rail, thin spring light. No text, no letters, no words anywhere. 4:3 composition, cozy humorous mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny balcony in early March, a Chinese apartment. A young father in a light-blue hoodie sits on a small wooden stool with an old cream bedsheet draped over his shoulders, a towel around his neck, slightly nervous expression. Behind him, a grandmother with short grey hair, navy knit cardigan, holds a vintage silver manual hair clipper. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), holds a small white bowl of golden roasted soybeans and watches with delight. A small white curly poodle with orange patches lies at their feet looking up. Potted scallions and a sunflower seedling on the balcony rail, thin spring light. No text, no letters, no words anywhere. 4:3 composition, cozy humorous mood, high quality.`
   },
   body: [
     '三月一日，二月二。',

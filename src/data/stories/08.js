@@ -9,11 +9,11 @@ export default {
   summary:
     '植树节这天，大一班在院子角落种下一棵小桂花树，木牌上写着班级的名字。爷爷说，种树的人心里有以后。晚上，他又在阳台上埋下一颗向日葵种子，说：等它开花，你就毕业了。',
   cover: {
-    src: '',
+    src: 'images/stories/08.webp',
     alt: '幼儿园院子的一角，孩子们围着一个新挖的树坑，米老师扶着小树苗，佳宜蹲着往坑里填土，旁边立着一块手写的木牌',
     description:
       '三月中旬的幼儿园院子，阳光温和。一个刚挖好的树坑，一棵细细的小桂花树苗立在中间，根部裹着草绳。米老师扎高马尾、穿米白开衫，双手扶着树苗。佳宜蹲在旁边，两只手捧着一把土，小心地往坑里放；方嘉桐拿着一把比自己还高的铁锹；杜一菲抱着一块木牌。墙角有刚冒芽的迎春花。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny courtyard corner of a Chinese kindergarten in mid-March. A freshly dug planting hole with a slender young osmanthus sapling wrapped in straw rope; a young teacher Miss Mi (high ponytail, cream knit cardigan, sunflower pin) holds the trunk steady. A 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, light-green jacket) squats and cups soil in both hands. A boy in a green jacket holds a shovel taller than himself; a quiet girl with a bob haircut holds a small wooden sign. Yellow forsythia budding along the wall, soft spring light, a few birds on the wall. No text, no letters, no words anywhere. 4:3 composition, hopeful gentle mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny courtyard corner of a Chinese kindergarten in mid-March. A freshly dug planting hole with a slender young osmanthus sapling wrapped in straw rope; a young teacher Miss Mi (high ponytail, cream knit cardigan, sunflower pin) holds the trunk steady. A 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, light-green jacket) squats and cups soil in both hands. A boy in a green jacket holds a shovel taller than himself; a quiet girl with a bob haircut holds a small wooden sign. Yellow forsythia budding along the wall, soft spring light, a few birds on the wall. No text, no letters, no words anywhere. 4:3 composition, hopeful gentle mood, high quality.`
   },
   body: [
     '三月十二日，植树节。',

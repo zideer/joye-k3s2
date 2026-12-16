@@ -9,11 +9,11 @@ export default {
   summary:
     '这是幼儿园里最后一个六一。大一班跳一支集体舞，穿白衬衫、蓝裙子，佳宜站在第三排。幕布后面能听见台下的说话声，她的手心全是汗。音乐一响，三十五个人一起举起手，像一小片会动的树林。',
   cover: {
-    src: '',
+    src: 'images/stories/23.webp',
     alt: '幼儿园礼堂的舞台上，大一班的孩子们穿着白衬衫蓝裙子跳集体舞，一起举起手臂，台下家长举着手机，米老师在侧幕打拍子',
     description:
       '幼儿园礼堂的舞台，幕布拉开，顶上挂着一排彩色气球。大一班的孩子们穿白衬衫、蓝裙子或蓝裤子，站成三排，一起把手臂举向斜上方，像一片小树林。佳宜站在第三排，脸上有腮红，头上有红色的小头花。台下是模糊的家长和举起的手机。侧幕边，米老师半蹲着打拍子，眼睛发亮。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage with curtains open and a row of colorful balloons above. Children in white shirts and blue skirts or trousers stand in three rows, all raising their arms diagonally upward like a small forest. In the third row, a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin replaced by a small red flower, rosy cheeks) dances. In the wings, a teacher with a high ponytail crouches, keeping time with her hands, eyes shining. Blurred audience and raised phones below the stage. Warm stage light. No text, no letters, no words anywhere. 4:3 composition, joyful nervous mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage with curtains open and a row of colorful balloons above. Children in white shirts and blue skirts or trousers stand in three rows, all raising their arms diagonally upward like a small forest. In the third row, a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin replaced by a small red flower, rosy cheeks) dances. In the wings, a teacher with a high ponytail crouches, keeping time with her hands, eyes shining. Blurred audience and raised phones below the stage. Warm stage light. No text, no letters, no words anywhere. 4:3 composition, joyful nervous mood, high quality.`
   },
   body: [
     '五月三十日，六一演出。',

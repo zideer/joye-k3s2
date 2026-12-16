@@ -9,11 +9,11 @@ export default {
   summary:
     '米老师说，毕业纪念册上每个人都要自己签名。于佳宜练了很多遍，“于”字写得笔直，“佳”和“宜”却总是歪的。爸爸告诉她这个名字的意思。最后她在签名旁边写下日期，没有擦掉那个歪歪的最后一横。',
   cover: {
-    src: '',
+    src: 'images/stories/11.webp',
     alt: '午后的教室里，佳宜趴在桌上握着一支铅笔，在田字格里写“于佳宜”，纸上写满了练习的名字，橡皮屑散在一边',
     description:
       '幼儿园教室，午后的光从窗户斜进来。佳宜趴在一张小桌上，右手握着一支削得尖尖的铅笔，在田字格里一笔一画地写“于佳宜”三个字。纸上写满了一行行练习，有的歪、有的挤。桌角有一块用了一半的橡皮，橡皮屑像小小的白芝麻。她的左手压着纸，指节用力。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a quiet kindergarten classroom in the afternoon, warm slanted sunlight from the window. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, cream sweater), leans over a small table, gripping a sharpened pencil, writing Chinese characters stroke by stroke inside grid squares. The page is full of repeated practice characters, some crooked, some crowded. A half-used eraser and tiny eraser crumbs at the corner. Her left hand presses the paper, knuckles a little tense. Pencil case, a cup of water, green plant on the windowsill. No text, no letters, no words anywhere except the child's handwriting-like strokes. 4:3 composition, focused tender mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a quiet kindergarten classroom in the afternoon, warm slanted sunlight from the window. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, cream sweater), leans over a small table, gripping a sharpened pencil, writing Chinese characters stroke by stroke inside grid squares. The page is full of repeated practice characters, some crooked, some crowded. A half-used eraser and tiny eraser crumbs at the corner. Her left hand presses the paper, knuckles a little tense. Pencil case, a cup of water, green plant on the windowsill. No text, no letters, no words anywhere except the child's handwriting-like strokes. 4:3 composition, focused tender mood, high quality.`
   },
   body: [
     '四月，米老师在门上贴了一张新的纸。',

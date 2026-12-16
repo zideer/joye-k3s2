@@ -9,11 +9,11 @@ export default {
   summary:
     '清明这天，奶奶从河边采回一把艾草，把绿色的汁一点一点揉进糯米粉里。爷爷从柜子顶上取下一只旧风筝，带佳宜去空地上放。小雨落下来的时候，他们收了线回家，桌上摆着两只留给太爷爷的青团。',
   cover: {
-    src: '',
+    src: 'images/stories/12.webp',
     alt: '清明时节的厨房，奶奶和佳宜在木桌边揉青团，桌上一碗豆沙、一盘艾草，蒸笼冒着白汽，窗外下着细细的小雨',
     description:
       '清明上午的厨房，木桌上铺着纱布。奶奶穿藏蓝色开衫，手上沾着绿色的糯米粉，正在揉一个青团；佳宜站在小板凳上，也捏着一个小团子，鼻尖沾了一点粉。桌上有一碗深红的豆沙、一把洗净的艾草、一只竹蒸笼，白汽正从笼盖缝里冒出来。窗玻璃上有细雨的水痕，窗外是一小片湿绿的树。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Qingming morning. On a wooden table covered with gauze: a bowl of dark red bean paste, a bunch of fresh mugwort leaves, a bamboo steamer with steam rising. A grandmother with short grey hair and a navy cardigan, hands dusted with green rice-flour, shapes a green ball; a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, apron over a cream sweater) stands on a small stool shaping a tiny one, a smudge of flour on her nose. Rain streaks on the window, wet green trees outside, gentle grey light. No text, no letters, no words anywhere. 4:3 composition, warm homely mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Qingming morning. On a wooden table covered with gauze: a bowl of dark red bean paste, a bunch of fresh mugwort leaves, a bamboo steamer with steam rising. A grandmother with short grey hair and a navy cardigan, hands dusted with green rice-flour, shapes a green ball; a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, apron over a cream sweater) stands on a small stool shaping a tiny one, a smudge of flour on her nose. Rain streaks on the window, wet green trees outside, gentle grey light. No text, no letters, no words anywhere. 4:3 composition, warm homely mood, high quality.`
   },
   body: [
     '四月五日，清明。',

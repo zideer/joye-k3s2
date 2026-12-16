@@ -9,11 +9,11 @@ export default {
   summary:
     '妈妈带佳宜去文具店，买了三支铅笔、一块橡皮和一只卷笔刀。第一支铅笔放进书包侧兜，佳宜一晚上拿出来看了四次。她学会用卷笔刀，也学会一件事：铅笔是往前的，人也是。',
   cover: {
-    src: '',
+    src: 'images/stories/13.webp',
     alt: '文具店的货架前，一排排铅笔插在笔筒里，佳宜踮着脚伸出手，妈妈在旁边提着一只小篮子，篮子里放着橡皮和卷笔刀',
     description:
       '一家小小的文具店，木色货架一直排到天花板。笔筒里插着一把把铅笔，颜色深浅不一；玻璃柜里放着橡皮、尺子和卷笔刀。佳宜穿浅黄外套，踮着脚，手指正碰上一支削得尖尖的铅笔；妈妈穿深红围裙外面套着外套，手里提着一只小篮子。店里的灯是暖白的，纸和木头的味道很浓。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small cozy Chinese stationery shop. Wooden shelves rise to the ceiling, cups full of pencils in different colors, a glass case with erasers, rulers and sharpeners. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow jacket), stands on tiptoe reaching for a sharpened pencil. Her mother (black low ponytail, dark-red apron under an open coat) holds a small shopping basket with an eraser and a sharpener. Warm white light, paper and wood textures, a shopkeeper blurred in the background. No text, no letters, no words anywhere. 4:3 composition, small-exciting mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small cozy Chinese stationery shop. Wooden shelves rise to the ceiling, cups full of pencils in different colors, a glass case with erasers, rulers and sharpeners. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow jacket), stands on tiptoe reaching for a sharpened pencil. Her mother (black low ponytail, dark-red apron under an open coat) holds a small shopping basket with an eraser and a sharpener. Warm white light, paper and wood textures, a shopkeeper blurred in the background. No text, no letters, no words anywhere. 4:3 composition, small-exciting mood, high quality.`
   },
   body: [
     '四月十日，晚上，妈妈说要带我去一个地方。',

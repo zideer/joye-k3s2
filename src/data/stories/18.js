@@ -9,11 +9,11 @@ export default {
   summary:
     '立夏这天，奶奶搬出一杆老秤，要给全家人称一称。佳宜坐在竹篮里，被慢慢吊起来：十八公斤，比去年重了三斤。奶奶说，立夏称人，夏天就不疰夏。豆豆也称了，它重了快两公斤。',
   cover: {
-    src: '',
+    src: 'images/stories/18.webp',
     alt: '立夏的客厅里，奶奶提着一杆老秤，秤下挂着一只竹篮，佳宜坐在篮里笑，旁边地上放着一盆蚕豆，豆豆仰头看',
     description:
       '立夏上午的客厅，窗帘半开。奶奶穿藏蓝色开衫，双手提着一杆长长的木杆秤，秤杆上有铜色的星点，秤砣是黑色的铁块。秤钩上挂着一只竹篮，佳宜坐在里面，两只手扶着篮沿，笑得露出牙。地上放着一只搪瓷盆，里面是剥了一半的蚕豆荚。脚边，白色卷毛的小狗仰头看，尾巴翘着。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese living room on Lixia, the first day of summer, morning light through half-open curtains. A grandmother with short grey hair and a navy cardigan lifts a long wooden steelyard scale with brass star marks and a black iron weight. Hanging from its hook is a bamboo basket; a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green summer top), sits inside holding the rim, laughing. On the floor a enamel basin of broad bean pods, and a small white curly poodle looking up with a wagging tail. Warm domestic details, wooden furniture. No text, no letters, no words anywhere. 4:3 composition, cheerful homely mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese living room on Lixia, the first day of summer, morning light through half-open curtains. A grandmother with short grey hair and a navy cardigan lifts a long wooden steelyard scale with brass star marks and a black iron weight. Hanging from its hook is a bamboo basket; a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green summer top), sits inside holding the rim, laughing. On the floor a enamel basin of broad bean pods, and a small white curly poodle looking up with a wagging tail. Warm domestic details, wooden furniture. No text, no letters, no words anywhere. 4:3 composition, cheerful homely mood, high quality.`
   },
   body: [
     '五月五日，立夏。',

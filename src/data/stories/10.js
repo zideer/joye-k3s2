@@ -9,11 +9,11 @@ export default {
   summary:
     '大一班排着队走进马路对面的小学。操场大得一眼望不到边，铃声一响，佳宜吓得捂住了耳朵。一年级的教室里有讲台、黑板和四十张小课桌。米老师说：小学不是另一个星球，它只是比幼儿园大一点。',
   cover: {
-    src: '',
+    src: 'images/stories/10.webp',
     alt: '小学的走廊里，一群幼儿园孩子排着队探头看一年级的教室，教室里小学生坐得笔直，佳宜站在队伍中间，手半举在耳朵边',
     description:
       '小学教学楼的长走廊，水磨石地面，墙上贴着手抄报。一扇敞开的教室门里，一年级的小学生端坐在课桌前，黑板上还有没擦净的粉笔字。门外，大一班的孩子们排成一列，好奇地往里看。佳宜站在队伍中间，一只手半举在耳朵边，像是刚被什么声音吓了一跳。窗外的香樟叶子很绿。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a long primary-school corridor in China with terrazzo floor. Through an open classroom door, first-grade children sit upright at small desks, a blackboard with chalk dust, a teacher's podium. Outside the door, a line of kindergarten children peeks in curiously. In the middle, a 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, pale-blue jacket) half-raises one hand near her ear, startled by a bell. Warm morning light, green camphor leaves outside the tall windows. No text, no letters, no words anywhere. 4:3 composition, curious nervous mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a long primary-school corridor in China with terrazzo floor. Through an open classroom door, first-grade children sit upright at small desks, a blackboard with chalk dust, a teacher's podium. Outside the door, a line of kindergarten children peeks in curiously. In the middle, a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, pale-blue jacket) half-raises one hand near her ear, startled by a bell. Warm morning light, green camphor leaves outside the tall windows. No text, no letters, no words anywhere. 4:3 composition, curious nervous mood, high quality.`
   },
   body: [
     '三月二十六日，我们要去参观小学。',

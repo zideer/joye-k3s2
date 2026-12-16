@@ -9,11 +9,11 @@ export default {
   summary:
     '春季运动会，佳宜跑接力的最后一棒。她掉了一次棒，弯腰捡起来，接着跑。等她跑到终点，别人已经在喝水了。可是全班冲过来抱住她，张申浦一直在跑道内侧陪着她跑。',
   cover: {
-    src: '',
+    src: 'images/stories/17.webp',
     alt: '幼儿园红色跑道上，佳宜握着接力棒跑在最后，脸颊通红，跑道内侧张申浦陪着她跑，栏杆外家长们在喊加油',
     description:
       '幼儿园操场的红色跑道，白线清晰。佳宜穿着运动服、胸前别着号码布，右手握着红白相间的接力棒，头发被风吹到脑后，脸通红，嘴张开在喘气。跑道内侧的草地上，张申浦披着橙色小披风，跟她并排跑，一边跑一边朝她喊。栏杆外，家长们举着手机，米老师在终点张开双臂。背景是滑梯和刚长满叶子的树。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field with a red running track and white lane lines. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, sports shirt with a blank paper bib), runs hard with a red-and-white relay baton in her right hand, hair blown back, cheeks flushed, mouth open breathing. On the grass inside the track, a boy in an orange cape runs alongside her shouting encouragement. Behind the fence, parents hold up phones; a teacher with a high ponytail opens her arms at the finish line. Playground slide and leafy trees in the background, bright spring afternoon. No text, no letters, no words anywhere. 4:3 composition, energetic emotional mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field with a red running track and white lane lines. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, sports shirt with a blank paper bib), runs hard with a red-and-white relay baton in her right hand, hair blown back, cheeks flushed, mouth open breathing. On the grass inside the track, a boy in an orange cape runs alongside her shouting encouragement. Behind the fence, parents hold up phones; a teacher with a high ponytail opens her arms at the finish line. Playground slide and leafy trees in the background, bright spring afternoon. No text, no letters, no words anywhere. 4:3 composition, energetic emotional mood, high quality.`
   },
   body: [
     '四月三十日，运动会。',

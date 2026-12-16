@@ -9,11 +9,11 @@ export default {
   summary:
     '毕业典礼前最后一次彩排，佳宜站在第三排中间。米老师说，你的声音不用最大，要稳住。下午下起大雨，奶奶在河边帮她解下戴了二十四天的五彩绳，让水把不好的东西带走。',
   cover: {
-    src: '',
+    src: 'images/stories/29.webp',
     alt: '礼堂舞台上的彩排，孩子们排成三排唱歌，米老师在台前打拍子，窗外下着大雨，玻璃上全是水',
     description:
       '幼儿园礼堂的舞台，幕布半开，没有开灯，只有窗外的天光。孩子们站在三排，手里没有话筒，正在练习张嘴唱歌。米老师站在台前，一只手抬起打拍子，另一只手指着第三排。舞台侧面的高窗上全是雨水，玻璃被雨糊成一片，外面树影模糊。地板上放着几只水壶。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage during rehearsal, curtains half open, no stage lights, only grey daylight from tall side windows covered in rain. Children stand in three rows practicing singing with open mouths, no microphones. A teacher with a high ponytail stands in front, one hand raised keeping time, the other pointing toward the third row. Water bottles on the floor, wet window glass blurring green trees outside. Quiet concentrated atmosphere. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage during rehearsal on a rainy summer day, curtains half open, no stage lights, only grey daylight from tall side windows covered in rain. Children in summer clothes stand in three rows practicing singing with open mouths, no microphones. In the third row, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, pale-yellow short-sleeve shirt), sings earnestly, looking toward the teacher. A teacher with a high ponytail stands in front, one hand raised keeping time, the other pointing toward the third row. Water bottles on the floor, wet window glass blurring green trees outside. Quiet concentrated atmosphere. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十三日，彩排。',

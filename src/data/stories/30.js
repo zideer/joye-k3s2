@@ -9,11 +9,11 @@ export default {
   summary:
     '毕业墙画好了，米老师让每个人在墙角签上自己的名字和日期。方嘉桐把表格最后一格填上了。一个路过的小班孩子问：毕业是什么？佳宜想了很久，说：就是换一个地方上学。',
   cover: {
-    src: '',
+    src: 'images/stories/30.webp',
     alt: '走廊尽头的毕业墙上，孩子们一个一个上前签名，佳宜握着笔在墙边写“于佳宜”，方嘉桐蹲在角落的表格前填最后一格',
     description:
       '幼儿园走廊尽头的毕业墙，壁画已经完成：一棵树、一条跑道、一扇窗，墙角是一排黄色的手印。三十五个孩子有的站着、有的蹲着，正在墙上签名。佳宜握着马克笔，微微弯腰，在墙的右下角写自己的名字。方嘉桐蹲在角落的表格前，正把最后一格涂上颜色。杜一菲在他旁边，用细笔画小图案。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the finished graduation wall at the end of a kindergarten corridor: a painted tree, a red running track, a third-floor window, and a row of small yellow handprints in the corner. Children stand and crouch, signing their names on the wall with markers. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, white shirt), bends slightly writing her name in the lower right corner. A boy in a green jacket crouches at a painted grid table, coloring the very last square; a girl with a bob haircut sits beside him drawing tiny patterns. Warm afternoon light. No text, no letters, no words anywhere except childlike name strokes. 4:3 composition, tender ceremonial mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the finished graduation wall at the end of a kindergarten corridor: a painted tree, a red running track, a third-floor window, and a row of small yellow handprints in the corner. Children stand and crouch, signing their names on the wall with markers. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, white shirt), bends slightly writing her name in the lower right corner. A boy in a green jacket crouches at a painted grid table, coloring the very last square; a girl with a bob haircut sits beside him drawing tiny patterns. Warm afternoon light. No text, no letters, no words anywhere except childlike name strokes. 4:3 composition, tender ceremonial mood, high quality.`
   },
   body: [
     '六月二十五日，毕业墙完成了。',

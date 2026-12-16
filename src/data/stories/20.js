@@ -9,11 +9,11 @@ export default {
   summary:
     '五月的一个晚上，珍珠缩在笼子角落，连草都不闻。它一天没有排便，妈妈说这是很要紧的事，抱着纸箱打车去了宠物医院。佳宜站在门口，看楼道的声控灯灭了又亮。第二天早上，珍珠吃了一口草。',
   cover: {
-    src: '',
+    src: 'images/stories/20.webp',
     alt: '深夜的楼道口，妈妈抱着一个垫着毛巾的纸箱往外走，佳宜穿着睡衣站在门口，楼道的声控灯亮着，一只小狗趴在她脚边',
     description:
       '深夜的居民楼楼道，水泥地面，声控灯发出暖白的光。妈妈穿着外套，怀里抱着一个纸箱，箱子里垫着浅色毛巾，一只米白色的小兔子缩在上面。佳宜穿粉色睡衣、光脚穿拖鞋，站在门口，一只手扶着门框。脚边，白色卷毛的小狗趴着，头搁在前爪上。楼道尽头是漆黑的窗。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a residential building corridor late at night, concrete floor, warm-white motion-sensor light. A mother in a coat carries a cardboard box lined with a pale towel; a small creamy-white rabbit huddles on it, ears flat. A 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pink pajamas, slippers), stands at the doorway holding the door frame, watching. A small white curly poodle lies at her feet, chin on paws. A dark window at the end of the corridor, long shadows, quiet anxious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a residential building corridor late at night, concrete floor, warm-white motion-sensor light. A mother in a coat carries a cardboard box lined with a pale towel; a small creamy-white rabbit huddles on it, ears flat. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pink pajamas, slippers), stands at the doorway holding the door frame, watching. A small white curly poodle lies at her feet, chin on paws. A dark window at the end of the corridor, long shadows, quiet anxious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '五月的一个晚上，珍珠不动了。',

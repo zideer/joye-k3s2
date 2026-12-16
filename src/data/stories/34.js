@@ -9,12 +9,11 @@ export default {
   summary:
     '放暑假的第三天，爸爸用一张白纸和一把尺子，教佳宜画了一张计划表。表上写满了想做的事：给兔子梳毛、学游泳、看向日葵开花、和杜一菲视频。爸爸在最后留了一格空着，写“意外”，说这一格是留给想不到的事。七月的太阳很毒，爷爷把冻过的矿泉水瓶放进兔笼旁边，珍珠和奶茶趴在水瓶边上，把耳朵摊开成两片薄薄的叶子。',
   cover: {
-    src: '',
+    src: 'images/stories/34.webp',
     alt: '夏天的阳台：一张手画的计划表格用磁铁贴在门上，旁边地上一盆高高的向日葵，一只白色小狗趴在花盆边',
     description:
       '画面是夏日的阳台一角。一张白纸画着方格表，用彩色磁铁贴在阳台门上，格子里有歪歪扭扭的字和小图。旁边一盆向日葵已经长得很高，叶子像一把把小扇子，顶端顶着一个绿色的花苞。地上有一只卷毛小狗趴着，舌头伸出来一点。',
-    prompt:
-      '儿童绘本插画风格，夏天阳台，白色方格计划表贴在玻璃门上用彩色磁铁，旁边陶盆里一株高大的向日葵带绿色花苞，一只卷毛小白狗趴在花盆边吐舌头，阳光强烈，绿叶透光，暖黄色调，生活气息，无文字。'
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny summer balcony corner. A sheet of white paper with a hand-drawn grid chart is held to the glass balcony door by colorful magnets, each cell filled with wobbly childlike marks and tiny doodles. Beside it, a tall sunflower grows in a terracotta pot, big palm-like leaves glowing translucent in the strong sunlight, topped with a green bud. On the floor, a small white curly toy poodle with orange patches lies beside the pot, tongue slightly out. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, pale-yellow short-sleeve top and shorts), crouches next to the plan chart holding a marker, looking at it carefully. Warm yellow tones, bright summer light, everyday life mood. No readable text, no letters, no words anywhere except childlike scribbles. 4:3 composition, high quality.`
   },
   body: [
     '七月二号，放暑假的第三天。',

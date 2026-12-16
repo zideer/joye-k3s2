@@ -9,11 +9,11 @@ export default {
   summary:
     '走廊尽头那面墙空出来了。米老师说，这是毕业墙，每个人画一件三年里记得的事。方嘉桐画表格，杜一菲画树，李文允画纸船，佳宜画了三楼的那扇窗。最后，三十五个孩子在墙角按下了黄色的手印。',
   cover: {
-    src: '',
+    src: 'images/stories/14.webp',
     alt: '幼儿园走廊尽头的白墙前，孩子们穿着罩衣在画画，墙上已经有一棵树、一条跑道和一排小人，佳宜踮着脚在画一扇窗',
     description:
       '幼儿园走廊尽头的一面白墙，被画上了一幅长长的壁画：左边是一棵树和秋千，中间是一条红色跑道，右边是一扇三楼的窗。孩子们穿着旧的罩衣，手里拿着画笔和调色盘，地上铺满报纸。佳宜踮着脚，正用蓝色画一扇窗的框。杜一菲在旁边画树下的小人，方嘉桐蹲在角落画一张格子表格。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the end wall of a kindergarten corridor turned into a long children's mural: a tree with a swing on the left, a red running track in the middle, a third-floor window on the right. Children in old oversized smocks paint with brushes and paper plates of color, newspapers covering the floor. A 4-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, smock over her clothes) stands on tiptoe painting a window frame in blue. A girl with a bob haircut paints tiny figures under the tree; a boy in a green jacket crouches drawing a grid table in a corner. Bright afternoon light, paint splashes, joyful concentration. No text, no letters, no words anywhere. 4:3 composition, lively warm mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the end wall of a kindergarten corridor turned into a long children's mural: a tree with a swing on the left, a red running track in the middle, a third-floor window on the right. Children in old oversized smocks paint with brushes and paper plates of color, newspapers covering the floor. A 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, smock over her clothes) stands on tiptoe painting a window frame in blue. A girl with a bob haircut paints tiny figures under the tree; a boy in a green jacket crouches drawing a grid table in a corner. Bright afternoon light, paint splashes, joyful concentration. No text, no letters, no words anywhere. 4:3 composition, lively warm mood, high quality.`
   },
   body: [
     '走廊尽头那面墙，原来是被一个柜子挡着的。',

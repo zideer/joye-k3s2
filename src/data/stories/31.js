@@ -9,12 +9,11 @@ export default {
   summary:
     '毕业前一天，大一班要在幼儿园睡一夜。佳宜带着睡袋和一支小手电，走过只开了一半灯的三楼走廊，在教室的地板上铺开被子。夜里杜一菲想妈妈，张申浦把自己的手电借给了她。天亮的时候，米老师把窗帘拉开一条缝，孩子们第一次在幼儿园看见太阳升起来。',
   cover: {
-    src: '',
+    src: 'images/stories/31.webp',
     alt: '夜里的幼儿园教室：地板上铺着一排睡袋，月光从窗户斜进来，一个孩子抱着一支红色小手电',
     description:
       '画面是熄灯以后的教室。桌椅被推到墙边，地板上排着五颜六色的睡袋。窗外的月光斜斜地铺进来，在地上画出一格一格的窗框。角落里有一支红色的小手电，光是暖黄色的，照着两张挨在一起的垫子。',
-    prompt:
-      '儿童绘本插画风格，夜里的大班教室，月光从窗户斜射进来形成窗框形状的光斑，地板上整齐排列着彩色睡袋，几个孩子安静地躺着，一支红色小手电发出暖黄色微光，整体色调深蓝与暖黄对比，安静温柔的毕业夜气氛，柔和的笔触，无文字。'
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom after lights-out on a summer night. Tables and chairs are pushed against the wall; a row of colorful sleeping bags lies on the floor, moonlight slanting through the window casts bright square window-frame shadows on the floorboards. In a corner, a small red flashlight lies on the floor, its warm yellow beam softly lighting two mats placed side by side. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, light summer pajamas), lies in her sleeping bag, head turned toward the glow, eyes open. Deep blue and warm yellow contrast, quiet tender graduation-night mood, soft watercolor texture. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '毕业典礼的前一天，我们要在幼儿园睡一夜。',

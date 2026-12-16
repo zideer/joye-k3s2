@@ -9,11 +9,11 @@ export default {
   summary:
     '大班最后一个学期开学了。二月的风还带着冬天的牙齿，幼儿园门口却多了一张纸：距离毕业典礼还有一百三十天。米老师说，从今天起，日子会一天一天变少。而妈妈说的那个新年礼物，正在一天一天靠近。',
   cover: {
-    src: '',
+    src: 'images/stories/01.webp',
     alt: '初春早晨的幼儿园门口，佳宜背着姜黄色书包站在倒计时木牌前，三楼的走廊窗边米老师笑着招手，屋檐下还挂着一只没摘的红灯笼',
     description:
       '初春的苏州，幼儿园门口。佳宜穿米白色棉服、鹅黄色围巾，背姜黄色小书包，左侧别着黄色星星发卡，仰头看着一块手写的小木牌，牌上画着一百三十个小格子。三楼的走廊窗边，米老师扎高马尾、穿米白针织开衫，向她招手。屋檐下还挂着一只褪了色的红灯笼，风把它吹得轻轻靠墙。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early spring morning outside a cozy Chinese kindergarten. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, round face, big dark eyes, cream padded jacket, pale-yellow scarf, mustard-yellow small backpack), pauses on the stone steps and looks up at a small handmade wooden board covered with tiny empty grid squares. A young Chinese teacher, Miss Mi (high ponytail, cream knit cardigan, small sunflower pin, warm smile), leans out of a third-floor corridor window and waves. One faded red paper lantern hangs under the eave and sways. Bare magnolia branches with fuzzy buds, pale blue sky, thin morning haze, soft golden light. No text, no letters, no words anywhere. 4:3 composition, gentle storytelling mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early spring morning outside a cozy Chinese kindergarten. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, round face, big dark eyes, cream padded jacket, pale-yellow scarf, mustard-yellow small backpack), pauses on the stone steps and looks up at a small handmade wooden board covered with tiny empty grid squares. A young Chinese teacher, Miss Mi (high ponytail, cream knit cardigan, small sunflower pin, warm smile), leans out of a third-floor corridor window and waves. One faded red paper lantern hangs under the eave and sways. Bare magnolia branches with fuzzy buds, pale blue sky, thin morning haze, soft golden light. No text, no letters, no words anywhere. 4:3 composition, gentle storytelling mood, high quality.`
   },
   body: [
     '开学了。',

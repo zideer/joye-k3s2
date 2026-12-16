@@ -9,11 +9,11 @@ export default {
   summary:
     '半夜，第一声雷滚过屋顶，豆豆钻进床底，珍珠和奶茶一起跺脚。奶奶说，今天是惊蛰，雷不是发脾气，是在敲门，把睡了一整个冬天的小虫叫醒。早上，蚯蚓爬到了路上，空气像被洗过一样干净。',
   cover: {
-    src: '',
+    src: 'images/stories/06.webp',
     alt: '雨后的清晨，小区的小路上爬着一条蚯蚓，佳宜蹲下来看，奶奶在旁边撑着一把收起的伞，远处树叶被雨洗得发亮',
     description:
       '惊蛰清晨，雨后的小区小路，地面湿亮，倒映着灰白的天空。一条粉褐色的蚯蚓爬在石板路上。佳宜穿黄色雨靴、浅绿色外套，蹲下来，双手放在膝盖上，很好奇地看着。奶奶站在旁边，花白短发、藏蓝色开衫，手里拿着一把收拢的旧伞。路边的冬青叶片上挂着水珠，远处有一小片天光正在变亮。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early morning after a spring thunderstorm in a Chinese residential neighborhood. A pinkish-brown earthworm lies on a wet stone path that reflects pale grey sky. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green jacket, small yellow rain boots), squats with hands on her knees, curious. Her grandmother (short grey hair, navy knit cardigan, beige scarf) stands beside her holding a closed old umbrella, smiling. Water droplets on holly leaves, wet green branches, a patch of sky brightening in the distance, thin mist. No text, no letters, no words anywhere. 4:3 composition, fresh quiet mood, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early morning after a spring thunderstorm in a Chinese residential neighborhood. A pinkish-brown earthworm lies on a wet stone path that reflects pale grey sky. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green jacket, small yellow rain boots), squats with hands on her knees, curious. Her grandmother (short grey hair, navy knit cardigan, beige scarf) stands beside her holding a closed old umbrella, smiling. Water droplets on holly leaves, wet green branches, a patch of sky brightening in the distance, thin mist. No text, no letters, no words anywhere. 4:3 composition, fresh quiet mood, high quality.`
   },
   body: [
     '半夜，我被一声雷吵醒了。',
