@@ -256,7 +256,7 @@ export const pets = [
     role: '于家的小兔子 · 侏儒兔',
     color: '#C8B6A0',
     soft: '#F7F1E8',
-    image: 'images/placeholder.svg',
+    image: 'images/characters/zhenzhu.webp',
     alt: '珍珠：一只米白色的小侏儒兔，耳朵短而圆，眼睛像两颗黑豆，正低头吃草',
     description:
       '新年礼物里先探出头的那一只。米白色的毛，像冬天晒过的一小团棉花；耳朵短而圆，立着的时候只有一点点高。它胆小，前三天只肯缩在纸箱的角落；第七天，它第一次从佳宜的手心里把一根提摩西草叼走，胡须扫过她的掌心。'
@@ -267,7 +267,7 @@ export const pets = [
     role: '于家的小兔子 · 侏儒兔',
     color: '#B08258',
     soft: '#F9EFE2',
-    image: 'images/placeholder.svg',
+    image: 'images/characters/naicha.webp',
     alt: '奶茶：一只奶茶色的小侏儒兔，鼻尖颜色深一些，眼睛圆亮，正用后脚站起来张望',
     description:
       '后探出头的那一只。奶茶色的毛，鼻尖和耳朵尖的颜色深一点，像有人用浓一点的茶汤在它的鼻子上点了一下。它比珍珠胆大，会用后脚站起来，前爪搭在笼门上，把整个身子拉成一个小“7”字。它最喜欢咬纸，佳宜的作业本被啃掉过一个角。'
@@ -278,7 +278,7 @@ export const pets = [
     role: '于家的小狗 · 泰迪',
     color: '#C99A55',
     soft: '#FBF0D7',
-    image: 'images/placeholder.svg',
+    image: 'images/characters/doudou.webp',
     alt: '豆豆：一只白色卷毛的泰迪小狗，身上点缀着橙色斑块，两条小眉毛像两个逗号，正歪着头看人',
     description:
       '去年春天来到于家的泰迪狗，现在一岁半了。白色的皮毛上点缀着许多橙色斑块，两条小眉毛像两个逗号。兔子来的第一个星期，它趴在笼子外面看了一整个上午，尾巴不敢摇，喉咙里发出很轻的“呜”。后来它学会了一件事：笼子里的两个小家伙，不能追。'

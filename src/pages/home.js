@@ -39,7 +39,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset(placeholder)}" alt="初春的幼儿园门口，佳宜背着姜黄色书包走上台阶，三楼的走廊上米老师向她招手，门口的玉兰刚抽出花苞" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="初春的幼儿园门口，佳宜背着姜黄色书包走上台阶，三楼的走廊上米老师向她招手，门口的玉兰刚抽出花苞" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} 大班下学期</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('heart')} 珍珠和奶茶来了</span>
       </div>
@@ -105,7 +105,7 @@ const joyeIntro = () => {
 const rabbitFeature = () => `
   <section class="section special-feature" id="rabbits">
     <div class="special-feature__banner">
-      <img src="${asset(placeholder)}" alt="客厅的木地板上，一只米白色和一只奶茶色的小侏儒兔并排吃草，阳光从窗帘缝里落到它们的背上" width="1536" height="1024" loading="lazy" />
+      <img src="${asset('images/scenes/rabbits-sun.webp')}" alt="客厅的木地板上，一只米白色和一只奶茶色的小侏儒兔并排吃草，阳光从窗帘缝里落到它们的背上" width="1536" height="1024" loading="lazy" />
       <div class="special-feature__banner-text">
         <span class="special-feature__badge">${icon('heart')} 第一章 · 第 01—07 篇</span>
         <h2>珍珠和奶茶：两只新年礼物</h2>
@@ -356,7 +356,7 @@ const graduationFeature = () => `
     <div class="mall-feature__grid">
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="教室门边的墙上贴着一张手画的倒计时表，一格一格写着日期，前几格已经被划掉" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/countdown.webp')}" alt="教室门边的墙上贴着一张手画的倒计时表，一格一格写着日期，前几格已经被划掉" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('clock')} 毕业倒计时</span>
@@ -367,7 +367,7 @@ const graduationFeature = () => `
       </article>
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="毕业典礼的舞台上，孩子们穿着白衬衫站成三排唱歌，台下的大人举起手机，有人抬手擦眼睛" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/graduation-stage.webp')}" alt="毕业典礼的舞台上，孩子们穿着白衬衫站成三排唱歌，台下的大人举起手机，有人抬手擦眼睛" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('star')} 凤凰花开的路口</span>
@@ -390,7 +390,7 @@ const grandpaFeature = () => {
     <section class="section grandpa-feature" id="grandpa">
       <div class="grandpa-feature__grid">
         <figure class="grandpa-feature__visual">
-          <img src="${asset(placeholder)}" alt="春天傍晚的阳台，爷爷蹲在花盆前松土，向日葵的小苗刚冒出两片叶子，佳宜在旁边举着小水壶" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/grandpa-sunflower.webp')}" alt="春天傍晚的阳台，爷爷蹲在花盆前松土，向日葵的小苗刚冒出两片叶子，佳宜在旁边举着小水壶" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('leaf')} 爷爷的向日葵</figcaption>
         </figure>
         <div class="grandpa-feature__copy">
@@ -413,7 +413,7 @@ const grandpaFeature = () => {
 const cultureFeature = () => {
   const items = [
     {
-      image: placeholder,
+      image: 'images/scenes/qingtuan.webp',
       alt: '清明前的厨房，奶奶在案板上揉青绿色的糯米面团，佳宜踮着脚往面团里加艾草汁',
       kicker: '清明',
       title: '绿要一点一点加',
@@ -421,7 +421,7 @@ const cultureFeature = () => {
       href: '#/stories/12'
     },
     {
-      image: placeholder,
+      image: 'images/scenes/lixia.webp',
       alt: '立夏午后的小院，奶奶提着一杆老秤，佳宜坐在秤钩下挂着的竹篮里，脚离地一点',
       kicker: '立夏',
       title: '称一称我有多重',
@@ -429,7 +429,7 @@ const cultureFeature = () => {
       href: '#/stories/18'
     },
     {
-      image: placeholder,
+      image: 'images/scenes/duanwu.webp',
       alt: '端午的厨房，奶奶在包粽子，桌上摆着泡好的糯米、红枣和青绿的粽叶，两只小兔子在笼子里好奇地看',
       kicker: '端午',
       title: '两只兔子闻艾草',

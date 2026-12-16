@@ -57,12 +57,12 @@ const catalog = () => `
 const placeholder = 'images/placeholder.svg';
 
 const sceneGallery = [
-  { src: placeholder, label: '大一班的教室', note: '在三楼，窗台上摆着一排小植物，门边贴着一张画满格子的倒计时' },
-  { src: placeholder, label: '珍珠奶茶的笼子', note: '客厅靠墙的角落，一只木屋、一个草篮，和一块被奶茶啃出花边的纸盒' },
-  { src: placeholder, label: '幼儿园的操场', note: '最后一次运动会的跑道、接力棒，和一条被风吹得鼓起来的横幅' },
-  { src: placeholder, label: '毕业墙', note: '一面贴满名字的墙，和方嘉桐画的那张“我们在一起的日子”表格' },
-  { src: placeholder, label: '爷爷的阳台', note: '三盆向日葵，一根小竹竿，和一本字写得歪歪的节气小本子' },
-  { src: placeholder, label: '毕业典礼的舞台', note: '三排站好的小朋友、一架钢琴、一束挂起来的花，和台下举得很高的手机' }
+  { src: 'images/scenes/classroom.webp', label: '大一班的教室', note: '在三楼，窗台上摆着一排小植物，门边贴着一张画满格子的倒计时' },
+  { src: 'images/scenes/rabbit-cage.webp', label: '珍珠奶茶的笼子', note: '客厅靠墙的角落，一只木屋、一个草篮，和一块被奶茶啃出花边的纸盒' },
+  { src: 'images/scenes/playground.webp', label: '幼儿园的操场', note: '最后一次运动会的跑道、接力棒，和一条被风吹得鼓起来的横幅' },
+  { src: 'images/scenes/graduate-wall.webp', label: '毕业墙', note: '一面贴满名字的墙，和方嘉桐画的那张“我们在一起的日子”表格' },
+  { src: 'images/scenes/grandpa-balcony.webp', label: '爷爷的阳台', note: '三盆向日葵，一根小竹竿，和一本字写得歪歪的节气小本子' },
+  { src: 'images/scenes/graduation-stage.webp', label: '毕业典礼的舞台', note: '三排站好的小朋友、一架钢琴、一束挂起来的花，和台下举得很高的手机' }
 ];
 
 const faqs = [
@@ -71,8 +71,8 @@ const faqs = [
     a: '这是一个计划跨越十八个学期的长期系列。目前完整创作、完整发布的是 K1-S1（小班上学期）、K1-S2（小班下学期）、K2-S1（中班上学期）、K2-S2（中班下学期）、K3-S1（大班上学期）与 K3-S2（大班下学期），各 35 篇。其余学期只做世界观与时间线规划，不会用大纲、占位故事或重复内容冒充已经完成的正文。'
   },
   {
-    q: '为什么故事里的插图是空白的？',
-    a: '人物图片沿用了系列统一设定的角色图，故事场景插图还在陆续补画。没有画好的页面，宁可放一张注明“插图待补”的占位图，也不用不相干的图片凑数。每一篇的封面说明、画面描述和英文提示词都已经写好，方便逐张替换，正文与文字说明不会改动。'
+    q: '插图是怎么画出来的？',
+    a: '所有插图都是为本系列单独生成的原创画面：先按每个人物写出统一的外形设定，再按每一篇的画面说明逐张生成，风格保持温暖的水彩绘本感。人物、场景和道具尽量前后一致，画面里不出现任何文字、字母或水印。'
   },
   {
     q: '需要注册吗？会收集孩子的信息吗？',
@@ -234,8 +234,8 @@ export const aboutPage = {
             </div>
             <div class="site-facts__item">
               <span>${icon('sun')}</span>
-              <h3>插图慢慢补齐</h3>
-              <p>站内不引用任何外部图片链接。人物图沿用系列统一的角色设定图，故事场景插图一张一张补；没有准备好的画面，就用本地占位图，并为每一张写好替代文字。</p>
+              <h3>原创插图</h3>
+              <p>站内不引用任何外部图片链接。35 篇故事封面、章节封面、首页主图、人物设定图与专题场景图都已配齐；每张图都写好了替代文字，方便读屏与加载失败时阅读。</p>
             </div>
             <div class="site-facts__item">
               <span>${icon('leaf')}</span>
@@ -296,7 +296,7 @@ export const aboutPage = {
           <div>
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
-            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图仍在逐步补齐，不使用任何已有出版物的插图或角色形象；书中提到的歌曲只作为情节中的歌名出现，不引用歌词。</p>
+            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片与故事插图均为系列统一的原创 AI 生成画面，不使用任何已有出版物的插图或角色形象；书中提到的歌曲只作为情节中的歌名出现，不引用歌词。</p>
             <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>

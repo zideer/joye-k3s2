@@ -169,7 +169,7 @@ export const charactersPage = {
 
         <section class="clover-rules" aria-labelledby="class-rules-title">
           <div class="clover-rules__visual">
-            <img src="${asset('images/placeholder.svg')}" alt="大一班的教室：三楼的窗边摆着一排植物，墙上贴着孩子们的画，门边挂着一张画满格子的倒计时" width="1024" height="768" loading="lazy" />
+            <img src="${asset('images/scenes/classroom.webp')}" alt="大一班的教室：三楼的窗边摆着一排植物，墙上贴着孩子们的画，门边挂着一张画满格子的倒计时" width="1024" height="768" loading="lazy" />
             <span class="clover-rules__stamp">${icon('clover')} 大一班</span>
           </div>
           <div class="clover-rules__content">

@@ -9,7 +9,7 @@ const stops = [
     id: 'name',
     kicker: '第一站 · 名字',
     title: '一只米白，一只奶茶色',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/rabbits-name.webp',
     alt: '客厅的地板上，两只小侏儒兔并排蹲着，一只米白，一只奶茶色，鼻尖对着同一个草篮',
     paragraphs: [
       '妈妈说，新年礼物已经在路上了。她说这话的时候，眼睛里有那种忍住笑的光，像藏着一个很大的秘密。',
@@ -21,7 +21,7 @@ const stops = [
     id: 'night',
     kicker: '第二站 · 第一夜',
     title: '夜里，笼子里有轻轻的一声“咚咚”',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/rabbits-night.webp',
     alt: '夜里，客厅角落的笼子里，两只小兔子缩在一起，月光落在笼子上，一只小狗趴在不远处看着它们',
     paragraphs: [
       '第一夜，珍珠和奶茶谁都不肯从窝里出来。它们缩在角落，把身子压得很低，只有鼻子在动。',
@@ -33,7 +33,7 @@ const stops = [
     id: 'day',
     kicker: '第三站 · 一天',
     title: '它的一天，比我的长一点，也慢一点',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/rabbits-day.webp',
     alt: '清晨的客厅，窗帘半开，一只米白小兔子用后脚站起来，前爪搭在笼门上张望，草篮里还剩半把干草',
     paragraphs: [
       '珍珠的一天从早上六点开始。它先在笼子里跑两圈，然后低头吃草，一根一根，吃得很认真，像有一件重要的作业。',
@@ -45,7 +45,7 @@ const stops = [
     id: 'hand',
     kicker: '第四站 · 手心',
     title: '第七天，它从我手里叼走了第一根草',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/rabbits-hand.webp',
     alt: '佳宜跪坐在地板上，手心放着一根干草，一只米白小兔子探头把草叼走，胡须几乎碰到她的手',
     paragraphs: [
       '前六天，只要佳宜把手伸进笼子，珍珠就往后退。',
@@ -58,7 +58,7 @@ const stops = [
     id: 'sick',
     kicker: '第五站 · 担心',
     title: '它不吃东西的那一晚',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/rabbits-sick.webp',
     alt: '深夜的客厅，妈妈抱着一个纸箱准备出门，佳宜穿着睡衣站在门口，一只小兔子缩在纸箱里的毛巾上',
     paragraphs: [
       '五月的一个晚上，珍珠忽然不动了。它把身子团成一个球，缩在角落里，草放在它面前，它连闻都不闻。',
@@ -146,8 +146,8 @@ export const rabbitsPage = {
             <a class="button button--primary" href="#/stories/2">从它们来的那天读起 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image special-hero__image--wide">
-            <img src="${asset('images/placeholder.svg')}" alt="客厅地板上两只小侏儒兔正在吃草，一只米白，一只奶茶色，阳光落在它们的背上" width="1536" height="1024" fetchpriority="high" />
-            <figcaption>${icon('heart')} 珍珠和奶茶 · 插画待补</figcaption>
+            <img src="${asset('images/scenes/rabbits-sun.webp')}" alt="客厅地板上两只小侏儒兔正在吃草，一只米白，一只奶茶色，阳光落在它们的背上" width="1536" height="1024" fetchpriority="high" />
+            <figcaption>${icon('heart')} 珍珠和奶茶 · 两只小侏儒兔</figcaption>
           </figure>
         </div>
       </section>
@@ -155,7 +155,7 @@ export const rabbitsPage = {
       <div class="page-shell page-shell--narrow">
         <section class="special-intro">
           <p class="special-intro__lead">一只兔子不会说话。它用耳朵转的方向、用鼻子的抽动、用后脚轻轻一跺，告诉你它在想什么。</p>
-          <p>这个专题把它们这一个春天的事收在一起：名字的来历、到家的第一夜、一天的时刻、第一次从手心叼走草，还有一个让佳宜整夜没睡好的晚上。插图还没有画好，先把文字留在这里。</p>
+          <p>这个专题把它们这一个春天的事收在一起：名字的来历、到家的第一夜、一天的时刻、第一次从手心叼走草，还有一个让佳宜整夜没睡好的晚上。</p>
         </section>
 
         <div class="stop-list">

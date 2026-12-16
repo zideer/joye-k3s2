@@ -11,7 +11,7 @@ const crafts = [
     id: 'qingtuan',
     kicker: '清明',
     title: '一团青绿，一团糯米香',
-    image: placeholder,
+    image: 'images/scenes/qingtuan.webp',
     alt: '清明前的厨房，奶奶在案板上揉青绿色的糯米面团，佳宜踮着脚往面团里加艾草汁，窗外下着小雨',
     stories: [12],
     lead: '艾草汁是绿色的。加一点，面团是浅浅的青；再加一点，就绿得像刚下过雨的草地。',
@@ -28,7 +28,7 @@ const crafts = [
     id: 'lixia',
     kicker: '立夏',
     title: '一杆老秤，和一枚又破了的蛋',
-    image: placeholder,
+    image: 'images/scenes/lixia.webp',
     alt: '立夏午后的小院，奶奶提着一杆老秤，佳宜坐在秤钩下挂着的竹篮里，脚尖刚好离开地面',
     stories: [18],
     lead: '立夏这天，奶奶又从柜子顶上取下一杆老秤。秤杆上有细细的星点，像一条被刻过的小路。',
@@ -45,7 +45,7 @@ const crafts = [
     id: 'duanwu',
     kicker: '端午',
     title: '一束艾草，三只漏米的粽子',
-    image: placeholder,
+    image: 'images/scenes/duanwu.webp',
     alt: '端午的厨房，奶奶在包粽子，桌上摆着泡好的糯米、红枣和青绿的粽叶，两只小兔子在笼子里探头',
     stories: [24],
     lead: '端午前几天，门口就挂上了一束艾草。走过去的时候，衣袖会带起一阵苦苦的、清清凉凉的香。',
@@ -104,7 +104,7 @@ const solarSection = () => {
     <section class="section spring-feature" id="solar">
       <div class="spring-feature__grid">
         <figure class="spring-feature__image">
-          <img src="${asset(placeholder)}" alt="春分的傍晚，小区楼下的砖地上，爷爷蹲着用铅笔量鸡蛋的影子，佳宜在旁边举着小本子" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/spring-equinox.webp')}" alt="春分的傍晚，小区楼下的砖地上，爷爷蹲着用铅笔量鸡蛋的影子，佳宜在旁边举着小本子" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('sun')} 爷爷的节气小本子</figcaption>
         </figure>
         <div class="spring-feature__copy">
@@ -164,7 +164,7 @@ export const culturePage = {
             <a class="button button--primary" href="#/stories/12">从青团开始 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image">
-            <img src="${asset(placeholder)}" alt="清明前的厨房，奶奶在案板上揉青绿色的糯米面团，佳宜踮着脚往面团里加艾草汁" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/scenes/qingtuan.webp')}" alt="清明前的厨房，奶奶在案板上揉青绿色的糯米面团，佳宜踮着脚往面团里加艾草汁" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sparkle')} 一团青绿，一笼春天</figcaption>
           </figure>
         </div>

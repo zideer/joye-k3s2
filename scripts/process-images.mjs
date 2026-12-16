@@ -8,8 +8,31 @@ const outputRoot = path.join(root, 'public', 'images');
 
 const storyIds = Array.from({ length: 35 }, (_, index) => String(index + 1).padStart(2, '0'));
 const decorations = ['home'];
+const scenes = [
+  'classroom',
+  'rabbit-cage',
+  'playground',
+  'graduate-wall',
+  'grandpa-balcony',
+  'graduation-stage',
+  'countdown',
+  'grandpa-sunflower',
+  'qingtuan',
+  'lixia',
+  'duanwu',
+  'spring-equinox',
+  'rabbits-sun',
+  'rabbits-name',
+  'rabbits-night',
+  'rabbits-day',
+  'rabbits-hand',
+  'rabbits-sick'
+];
 const characters = [
   'joye',
+  'zhenzhu',
+  'naicha',
+  'doudou',
   'teacher-mi',
   'liwenyun',
   'fangjiatong',
@@ -49,6 +72,12 @@ const targets = [
   ...decorations.map((name) => ({
     source: `decor-${name}.png`,
     output: `decorations/${name}.webp`,
+    width: 1024,
+    height: 768
+  })),
+  ...scenes.map((name) => ({
+    source: `scene-${name}.png`,
+    output: `scenes/${name}.webp`,
     width: 1024,
     height: 768
   }))
