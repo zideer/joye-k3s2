@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k3s2',
   ageRange: '5—6 岁 · 亲子共读',
   theme: '凤凰花开的时候，我们慢慢说再见。',
-  motto: '珍珠和奶茶，数到毕业那天。'
+  motto: '珍珠和奶茶，数到毕业。'
 };
 
 const stagePlan = [
