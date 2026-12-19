@@ -15,14 +15,14 @@
 
 | 篇 | 日期 | 标题 | 画面 |
 | --- | --- | --- | --- |
-| 01 | 2026-02-17 | 开学第一天，倒计时开始 | 初春早晨的幼儿园门口，佳宜背着姜黄色书包站在倒计时木牌前，三楼的走廊窗边米老师笑着招手，屋檐下还挂着一只没摘的红灯笼 |
-| 02 | 2026-02-19 | 珍珠和奶茶 | 客厅的木地板上，一个打开的纸箱，两只小侏儒兔探出头，一只米白一只奶茶色，佳宜跪坐在旁边，小狗豆豆在稍远处趴着看 |
-| 03 | 2026-02-21 | 兔子不吃胡萝卜 | 客厅窗边的兔笼前，佳宜蹲着，手里托着一片橘色的胡萝卜，笼子里一只米白兔子转过头不理她，旁边妈妈笑着蹲下来 |
-| 04 | 2026-02-26 | 雨水：墙上的蜗牛 | 雨天幼儿园走廊的白墙上，一只褐色蜗牛慢慢往上爬，身后留下一道银亮的痕迹，几个孩子蹲在旁边看，杜一菲抱着画本 |
-| 05 | 2026-03-01 | 二月二，奶奶的推子 | 三月上午的阳台，爸爸披着旧床单坐在小凳上，奶奶拿着老式手动推子给他理发，佳宜捧着装黄豆的小碗在旁边看，脚边躺着一只泰迪狗 |
-| 06 | 2026-03-05 | 惊蛰：第一声雷 | 雨后的清晨，小区的小路上爬着一条蚯蚓，佳宜蹲下来看，奶奶在旁边撑着一把收起的伞，远处树叶被雨洗得发亮 |
-| 07 | 2026-03-08 | 妇女节：妈妈的手 | 商场坚果柜台前，妈妈穿深红围裙正在称坚果，玻璃柜里一格一格装着花生和开心果，佳宜站在柜台外面仰头看，手里举着一张贺卡 |
-| 08 | 2026-03-12 | 植树节：种一棵会等的树 | 幼儿园院子的一角，孩子们围着一个新挖的树坑，米老师扶着小树苗，佳宜蹲着往坑里填土，旁边立着一块手写的木牌 |
+| 01 | 2026-03-02 | 开学第一天，倒计时开始 | 初春早晨的幼儿园门口，佳宜背着姜黄色书包站在倒计时木牌前，三楼的走廊窗边米老师笑着招手，屋檐下还挂着一只没摘的红灯笼 |
+| 02 | 2026-03-04 | 珍珠和奶茶 | 客厅的木地板上，一个打开的纸箱，两只小侏儒兔探出头，一只米白一只奶茶色，佳宜跪坐在旁边，小狗豆豆在稍远处趴着看 |
+| 03 | 2026-03-05 | 惊蛰：第一声雷 | 雨后的清晨，小区的小路上爬着一条蚯蚓，佳宜蹲下来看，奶奶在旁边撑着一把收起的伞，远处树叶被雨洗得发亮 |
+| 04 | 2026-03-06 | 春雨：墙上的蜗牛 | 雨天幼儿园走廊的白墙上，一只褐色蜗牛慢慢往上爬，身后留下一道银亮的痕迹，几个孩子蹲在旁边看，杜一菲抱着画本 |
+| 05 | 2026-03-07 | 兔子不吃胡萝卜 | 客厅窗边的兔笼前，佳宜蹲着，手里托着一片橘色的胡萝卜，笼子里一只米白兔子转过头不理她，旁边妈妈笑着蹲下来 |
+| 06 | 2026-03-08 | 妇女节：妈妈的手 | 商场坚果柜台前，妈妈穿深红围裙正在称坚果，玻璃柜里一格一格装着花生和开心果，佳宜站在柜台外面仰头看，手里举着一张贺卡 |
+| 07 | 2026-03-12 | 植树节：种一棵会等的树 | 幼儿园院子的一角，孩子们围着一个新挖的树坑，米老师扶着小树苗，佳宜蹲着往坑里填土，旁边立着一块手写的木牌 |
+| 08 | 2026-03-20 | 二月二，奶奶的推子 | 三月上午的阳台，爸爸披着旧床单坐在小凳上，奶奶拿着老式手动推子给他理发，佳宜捧着装黄豆的小碗在旁边看，脚边躺着一只泰迪狗 |
 | 09 | 2026-03-20 | 春分：白天和黑夜握手 | 幼儿园活动室的地板上，几个孩子趴着屏住呼吸，中间一只鸡蛋稳稳立着，佳宜双手离开鸡蛋，眼睛睁得圆圆的 |
 | 10 | 2026-03-26 | 参观小学 | 小学的走廊里，一群幼儿园孩子排着队探头看一年级的教室，教室里小学生坐得笔直，佳宜站在队伍中间，手半举在耳朵边 |
 | 11 | 2026-04-02 | 我会写自己的名字了 | 午后的教室里，佳宜趴在桌上握着一支铅笔，在田字格里写“于佳宜”，纸上写满了练习的名字，橡皮屑散在一边 |
@@ -38,9 +38,9 @@
 | 21 | 2026-05-21 | 小满：差一点点也很好 | 小满时节的麦田边，爷爷蹲着，佳宜手里举着一根麦穗，麦浪一直铺到天边，远处有电线杆和几幢矮房 |
 | 22 | 2026-05-26 | 第一次听见那首歌 | 午后空荡的教室，米老师坐在一架旧钢琴前弹奏，孩子们围坐在她周围的地垫上，窗外是五月底明亮的光 |
 | 23 | 2026-05-30 | 六一：最后一支舞 | 幼儿园礼堂的舞台上，大一班的孩子们穿着白衬衫蓝裙子跳集体舞，一起举起手臂，台下家长举着手机，米老师在侧幕打拍子 |
-| 24 | 2026-05-31 | 端午：艾草、粽子和两只兔子 | 端午的厨房，奶奶坐在小凳上包粽子，桌上摆着泡好的糯米、红枣和一叠粽叶，佳宜举着自己包的歪粽子，窗边挂着艾草 |
-| 25 | 2026-06-05 | 芒种：一边种，一边收 | 六月的阳台，爷爷蹲在花盆前剪小葱，佳宜捧着一小把刚剪下的葱，向日葵长到窗台高，叶子大大的 |
-| 26 | 2026-06-10 | 毕业照：三十五个人 | 幼儿园院子里的合影现场，孩子们穿着宽大的黑色小学士服排成三排，米老师站在中间，摄影师在三脚架后面，方嘉桐在最边上抬头数人 |
+| 24 | 2026-06-05 | 芒种：一边种，一边收 | 六月的阳台，爷爷蹲在花盆前剪小葱，佳宜捧着一小把刚剪下的葱，向日葵长到窗台高，叶子大大的 |
+| 25 | 2026-06-10 | 毕业照：三十五个人 | 幼儿园院子里的合影现场，孩子们穿着宽大的黑色小学士服排成三排，米老师站在中间，摄影师在三脚架后面，方嘉桐在最边上抬头数人 |
+| 26 | 2026-06-19 | 端午：艾草、粽子和两只兔子 | 端午的厨房，奶奶坐在小凳上包粽子，桌上摆着泡好的糯米、红枣和一叠粽叶，佳宜举着自己包的歪粽子，窗边挂着艾草 |
 | 27 | 2026-06-21 | 父亲节：爸爸的那一棒 | 小区楼下的空地，爸爸一个人跑着，手里握着纸做的接力棒，佳宜在前面伸手等着接棒，一只小狗在后面追 |
 | 28 | 2026-06-21 | 夏至：最长的一天 | 夏至傍晚的阳台，佳宜坐在小凳上，爷爷摇着蒲扇，窗外天还没黑，楼下亮起第一盏灯，脚边一只小狗趴着 |
 | 29 | 2026-06-23 | 彩排：站在第三排 | 礼堂舞台上的彩排，孩子们排成三排唱歌，米老师在台前打拍子，窗外下着大雨，玻璃上全是水 |
@@ -53,17 +53,17 @@
 
 ## 逐篇说明
 
-### 01 · 开学第一天，倒计时开始（2026-02-17）
+### 01 · 开学第一天，倒计时开始（2026-03-02）
 
 - 画面：初春早晨的幼儿园门口，佳宜背着姜黄色书包站在倒计时木牌前，三楼的走廊窗边米老师笑着招手，屋檐下还挂着一只没摘的红灯笼
-- 描述：初春的苏州，幼儿园门口。佳宜穿米白色棉服、鹅黄色围巾，背姜黄色小书包，左侧别着黄色星星发卡，仰头看着一块手写的小木牌，牌上画着一百三十个小格子。三楼的走廊窗边，米老师扎高马尾、穿米白针织开衫，向她招手。屋檐下还挂着一只褪了色的红灯笼，风把它吹得轻轻靠墙。
+- 描述：初春的苏州，幼儿园门口。佳宜穿米白色棉服、鹅黄色围巾，背姜黄色小书包，左侧别着黄色星星发卡，仰头看着一块手写的小木牌，牌上画着一百一十七个小格子。三楼的走廊窗边，米老师扎高马尾、穿米白针织开衫，向她招手。屋檐下还挂着一只褪了色的红灯笼，风把它吹得轻轻靠墙。
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-01.png
 
 ```text
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early spring morning outside a cozy Chinese kindergarten. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, round face, big dark eyes, cream padded jacket, pale-yellow scarf, mustard-yellow small backpack), pauses on the stone steps and looks up at a small handmade wooden board covered with tiny empty grid squares. A young Chinese teacher, Miss Mi (high ponytail, cream knit cardigan, small sunflower pin, warm smile), leans out of a third-floor corridor window and waves. One faded red paper lantern hangs under the eave and sways. Bare magnolia branches with fuzzy buds, pale blue sky, thin morning haze, soft golden light. No text, no letters, no words anywhere. 4:3 composition, gentle storytelling mood, high quality.
 ```
 
-### 02 · 珍珠和奶茶（2026-02-19）
+### 02 · 珍珠和奶茶（2026-03-04）
 
 - 画面：客厅的木地板上，一个打开的纸箱，两只小侏儒兔探出头，一只米白一只奶茶色，佳宜跪坐在旁边，小狗豆豆在稍远处趴着看
 - 描述：傍晚的客厅，暖黄色的灯光。纸箱放在木地板中央，箱盖上扎着几个小孔。一只米白色的小侏儒兔先探出半个头，另一只奶茶色的紧挨着它，两只耳朵短短圆圆。佳宜跪坐在旁边，双手放在膝盖上，眼睛睁得很亮；稍远处，白色卷毛的泰迪狗豆豆趴着，不敢动。
@@ -73,17 +73,17 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, cozy Chinese living room in early spring evening, warm lamp light. A cardboard box with small air holes sits on a wooden floor; two tiny baby dwarf rabbits peek out — one creamy white, one milk-tea brown with a slightly darker nose. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, cream sweater, mustard-yellow backpack set aside), kneels with her hands on her knees, eyes wide with wonder. A small white curly-haired toy poodle with orange patches lies far away, chin on the floor, watching quietly. Bamboo plant shadow on the wall, soft dusk blue window. No text, no letters, no words anywhere. 4:3 composition, tender storytelling mood, high quality.
 ```
 
-### 03 · 兔子不吃胡萝卜（2026-02-21）
+### 03 · 惊蛰：第一声雷（2026-03-05）
 
-- 画面：客厅窗边的兔笼前，佳宜蹲着，手里托着一片橘色的胡萝卜，笼子里一只米白兔子转过头不理她，旁边妈妈笑着蹲下来
-- 描述：周末上午，阳光照进客厅。佳宜蹲在兔笼前，摊开手掌，掌心里放着一片切好的胡萝卜。笼子里，米白色的珍珠把头转向另一边，奶茶色的一只凑近闻了闻。妈妈蹲在她身边，一只手轻轻搭在她背上，笑着说话。笼子里堆着金黄的干草。
+- 画面：雨后的清晨，小区的小路上爬着一条蚯蚓，佳宜蹲下来看，奶奶在旁边撑着一把收起的伞，远处树叶被雨洗得发亮
+- 描述：惊蛰清晨，雨后的小区小路，地面湿亮，倒映着灰白的天空。一条粉褐色的蚯蚓爬在石板路上。佳宜穿黄色雨靴、浅绿色外套，蹲下来，双手放在膝盖上，很好奇地看着。奶奶站在旁边，花白短发、藏蓝色开衫，手里拿着一把收拢的旧伞。路边的冬青叶片上挂着水珠，远处有一小片天光正在变亮。
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-03.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny weekend morning in a Chinese apartment living room. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, mustard-yellow sweater), squats in front of a rabbit hutch by the window, holding out one hand with a single slice of orange carrot on her palm, looking a little disappointed. Inside the hutch, a creamy-white dwarf rabbit turns its head away; a milk-tea-brown rabbit leans close to sniff. Her mother (black low ponytail, coral knit cardigan) squats beside her, smiling gently, hand on the girl's back. Golden hay fills the hutch, a water bottle hangs on the wire. Soft spring sunlight, dust motes in the air. No text, no letters, no words anywhere. 4:3 composition, warm humorous mood, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early morning after a spring thunderstorm in a Chinese residential neighborhood. A pinkish-brown earthworm lies on a wet stone path that reflects pale grey sky. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green jacket, small yellow rain boots), squats with hands on her knees, curious. Her grandmother (short grey hair, navy knit cardigan, beige scarf) stands beside her holding a closed old umbrella, smiling. Water droplets on holly leaves, wet green branches, a patch of sky brightening in the distance, thin mist. No text, no letters, no words anywhere. 4:3 composition, fresh quiet mood, high quality.
 ```
 
-### 04 · 雨水：墙上的蜗牛（2026-02-26）
+### 04 · 春雨：墙上的蜗牛（2026-03-06）
 
 - 画面：雨天幼儿园走廊的白墙上，一只褐色蜗牛慢慢往上爬，身后留下一道银亮的痕迹，几个孩子蹲在旁边看，杜一菲抱着画本
 - 描述：雨天的幼儿园走廊，白墙上有细密的水汽。一只褐色蜗牛贴在墙面上，壳上的纹路一圈一圈，两根触角伸得很长。佳宜和杜一菲、张申浦蹲在墙边，仰头看；杜一菲抱着画本，铅笔停在纸上。走廊尽头是被雨雾糊住的窗，外面的树绿得发亮。
@@ -93,44 +93,44 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, rainy day in a kindergarten corridor in Suzhou. On a white wall with faint moisture, a small brown snail climbs slowly, leaving a thin silver trail, its two tentacles stretched out. Three Chinese children squat nearby looking up: a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), a quiet girl with a chin-length bob and a pea-green clip holding a sketchbook and pencil, and a boy in an orange cape. At the end of the corridor, a rain-blurred window, wet green leaves glowing outside. Cool grey-blue light with warm skin tones. No text, no letters, no words anywhere. 4:3 composition, quiet curious mood, high quality.
 ```
 
-### 05 · 二月二，奶奶的推子（2026-03-01）
+### 05 · 兔子不吃胡萝卜（2026-03-07）
 
-- 画面：三月上午的阳台，爸爸披着旧床单坐在小凳上，奶奶拿着老式手动推子给他理发，佳宜捧着装黄豆的小碗在旁边看，脚边躺着一只泰迪狗
-- 描述：初春的阳台，阳光斜斜地照进来。爸爸披着一块米色旧床单坐在小木凳上，脖子上围一条毛巾，表情有点紧张。奶奶站在他身后，花白短发、藏蓝色开衫，手里握着一把银色的老式手动推子。佳宜穿着黄毛衣，捧一只小白碗，碗里是炒得金黄的黄豆。脚边趴着白色卷毛的泰迪狗，仰头看推子。
+- 画面：客厅窗边的兔笼前，佳宜蹲着，手里托着一片橘色的胡萝卜，笼子里一只米白兔子转过头不理她，旁边妈妈笑着蹲下来
+- 描述：周末上午，阳光照进客厅。佳宜蹲在兔笼前，摊开手掌，掌心里放着一片切好的胡萝卜。笼子里，米白色的珍珠把头转向另一边，奶茶色的一只凑近闻了闻。妈妈蹲在她身边，一只手轻轻搭在她背上，笑着说话。笼子里堆着金黄的干草。
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-05.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny balcony in early March, a Chinese apartment. A young father in a light-blue hoodie sits on a small wooden stool with an old cream bedsheet draped over his shoulders, a towel around his neck, slightly nervous expression. Behind him, a grandmother with short grey hair, navy knit cardigan, holds a vintage silver manual hair clipper. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), holds a small white bowl of golden roasted soybeans and watches with delight. A small white curly poodle with orange patches lies at their feet looking up. Potted scallions and a sunflower seedling on the balcony rail, thin spring light. No text, no letters, no words anywhere. 4:3 composition, cozy humorous mood, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny weekend morning in a Chinese apartment living room. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin on the left, mustard-yellow sweater), squats in front of a rabbit hutch by the window, holding out one hand with a single slice of orange carrot on her palm, looking a little disappointed. Inside the hutch, a creamy-white dwarf rabbit turns its head away; a milk-tea-brown rabbit leans close to sniff. Her mother (black low ponytail, coral knit cardigan) squats beside her, smiling gently, hand on the girl's back. Golden hay fills the hutch, a water bottle hangs on the wire. Soft spring sunlight, dust motes in the air. No text, no letters, no words anywhere. 4:3 composition, warm humorous mood, high quality.
 ```
 
-### 06 · 惊蛰：第一声雷（2026-03-05）
-
-- 画面：雨后的清晨，小区的小路上爬着一条蚯蚓，佳宜蹲下来看，奶奶在旁边撑着一把收起的伞，远处树叶被雨洗得发亮
-- 描述：惊蛰清晨，雨后的小区小路，地面湿亮，倒映着灰白的天空。一条粉褐色的蚯蚓爬在石板路上。佳宜穿黄色雨靴、浅绿色外套，蹲下来，双手放在膝盖上，很好奇地看着。奶奶站在旁边，花白短发、藏蓝色开衫，手里拿着一把收拢的旧伞。路边的冬青叶片上挂着水珠，远处有一小片天光正在变亮。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-06.png
-
-```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, early morning after a spring thunderstorm in a Chinese residential neighborhood. A pinkish-brown earthworm lies on a wet stone path that reflects pale grey sky. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green jacket, small yellow rain boots), squats with hands on her knees, curious. Her grandmother (short grey hair, navy knit cardigan, beige scarf) stands beside her holding a closed old umbrella, smiling. Water droplets on holly leaves, wet green branches, a patch of sky brightening in the distance, thin mist. No text, no letters, no words anywhere. 4:3 composition, fresh quiet mood, high quality.
-```
-
-### 07 · 妇女节：妈妈的手（2026-03-08）
+### 06 · 妇女节：妈妈的手（2026-03-08）
 
 - 画面：商场坚果柜台前，妈妈穿深红围裙正在称坚果，玻璃柜里一格一格装着花生和开心果，佳宜站在柜台外面仰头看，手里举着一张贺卡
 - 描述：商场里的坚果柜台，暖黄的灯光。玻璃格子里分装着花生、开心果、腰果，称重秤亮着小屏幕。妈妈穿深红色工作围裙、白衬衫，胸前别着工作牌，戴着透明手套，正低头装袋。柜台外，佳宜穿浅粉色外套，双手举着一张手绘贺卡，仰头看妈妈，眼神认真。背景虚化的商场走廊，灯很亮。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-07.png
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-06.png
 
 ```text
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a nut and dried-fruit counter inside a bright Chinese shopping mall. A mother in a dark-red work apron over a white shirt, name badge, clear plastic gloves, leans over a scale weighing peanuts, glass bins of pistachios and cashews behind her, a sealing machine on the counter. Outside the counter, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-pink jacket), holds up a hand-drawn card with both hands and looks up at her mother, eyes serious and tender. Warm yellow counter light, blurred mall corridor with bright ceiling lamps, a few customers far away. No text, no letters, no words anywhere. 4:3 composition, quiet emotional mood, high quality.
 ```
 
-### 08 · 植树节：种一棵会等的树（2026-03-12）
+### 07 · 植树节：种一棵会等的树（2026-03-12）
 
 - 画面：幼儿园院子的一角，孩子们围着一个新挖的树坑，米老师扶着小树苗，佳宜蹲着往坑里填土，旁边立着一块手写的木牌
 - 描述：三月中旬的幼儿园院子，阳光温和。一个刚挖好的树坑，一棵细细的小桂花树苗立在中间，根部裹着草绳。米老师扎高马尾、穿米白开衫，双手扶着树苗。佳宜蹲在旁边，两只手捧着一把土，小心地往坑里放；方嘉桐拿着一把比自己还高的铁锹；杜一菲抱着一块木牌。墙角有刚冒芽的迎春花。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-08.png
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-07.png
 
 ```text
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny courtyard corner of a Chinese kindergarten in mid-March. A freshly dug planting hole with a slender young osmanthus sapling wrapped in straw rope; a young teacher Miss Mi (high ponytail, cream knit cardigan, sunflower pin) holds the trunk steady. A 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin, light-green jacket) squats and cups soil in both hands. A boy in a green jacket holds a shovel taller than himself; a quiet girl with a bob haircut holds a small wooden sign. Yellow forsythia budding along the wall, soft spring light, a few birds on the wall. No text, no letters, no words anywhere. 4:3 composition, hopeful gentle mood, high quality.
+```
+
+### 08 · 二月二，奶奶的推子（2026-03-20）
+
+- 画面：三月上午的阳台，爸爸披着旧床单坐在小凳上，奶奶拿着老式手动推子给他理发，佳宜捧着装黄豆的小碗在旁边看，脚边躺着一只泰迪狗
+- 描述：初春的阳台，阳光斜斜地照进来。爸爸披着一块米色旧床单坐在小木凳上，脖子上围一条毛巾，表情有点紧张。奶奶站在他身后，花白短发、藏蓝色开衫，手里握着一把银色的老式手动推子。佳宜穿着黄毛衣，捧一只小白碗，碗里是炒得金黄的黄豆。脚边趴着白色卷毛的泰迪狗，仰头看推子。
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-08.png
+
+```text
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, sunny balcony in late March, a Chinese apartment. A young father in a light-blue hoodie sits on a small wooden stool with an old cream bedsheet draped over his shoulders, a towel around his neck, slightly nervous expression. Behind him, a grandmother with short grey hair, navy knit cardigan, holds a vintage silver manual hair clipper. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, mustard-yellow sweater), holds a small white bowl of golden roasted soybeans and watches with delight. A small white curly poodle with orange patches lies at their feet looking up. Potted scallions and a sunflower seedling on the balcony rail, thin spring light. No text, no letters, no words anywhere. 4:3 composition, cozy humorous mood, high quality.
 ```
 
 ### 09 · 春分：白天和黑夜握手（2026-03-20）
@@ -283,34 +283,34 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten auditorium stage with curtains open and a row of colorful balloons above. Children in white shirts and blue skirts or trousers stand in three rows, all raising their arms diagonally upward like a small forest. In the third row, a 5-year-old girl Joye (shoulder-length wavy black hair, yellow star hairpin replaced by a small red flower, rosy cheeks) dances. In the wings, a teacher with a high ponytail crouches, keeping time with her hands, eyes shining. Blurred audience and raised phones below the stage. Warm stage light. No text, no letters, no words anywhere. 4:3 composition, joyful nervous mood, high quality.
 ```
 
-### 24 · 端午：艾草、粽子和两只兔子（2026-05-31）
-
-- 画面：端午的厨房，奶奶坐在小凳上包粽子，桌上摆着泡好的糯米、红枣和一叠粽叶，佳宜举着自己包的歪粽子，窗边挂着艾草
-- 描述：端午上午的厨房，木桌上放着一只搪瓷盆，里面是泡得发亮的糯米，旁边一碗红枣、一叠洗净的粽叶和一卷棉线。奶奶坐在小凳上，花白短发，藏蓝开衫，手里正把粽叶折成漏斗。佳宜站着，举着一个歪歪的、用红线捆着的小粽子，鼻尖上沾了一粒米。门边挂着一束艾草和菖蒲，窗外的光很白。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-24.png
-
-```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Duanwu morning. On a wooden table: an enamel basin of glossy soaked glutinous rice, a bowl of red dates, a stack of washed bamboo leaves, a spool of cotton thread. A grandmother with short grey hair and a navy short-sleeved blouse sits on a low stool folding a leaf into a cone. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green top), holds up a crooked little bundle tied with red thread, a grain of rice stuck on her nose. A bundle of mugwort and sweet flag hangs by the door, bright white window light. No text, no letters, no words anywhere. 4:3 composition, warm festive mood, high quality.
-```
-
-### 25 · 芒种：一边种，一边收（2026-06-05）
+### 24 · 芒种：一边种，一边收（2026-06-05）
 
 - 画面：六月的阳台，爷爷蹲在花盆前剪小葱，佳宜捧着一小把刚剪下的葱，向日葵长到窗台高，叶子大大的
 - 描述：六月初的阳台，阳光很足。几个长条花盆排成一排，里面是绿油油的小葱和几棵苋菜。爷爷戴旧鸭舌帽、穿军绿外套，蹲着，手里拿着一把小剪刀剪葱。佳宜蹲在旁边，双手捧着一小把刚剪下的葱，葱白上还带着泥。旁边的花盆里，一棵向日葵已经长到窗台高，叶子巴掌大。地上放着一个小水壶。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-25.png
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-24.png
 
 ```text
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny balcony in early June. Rectangular planter boxes in a row with green scallions and a few amaranth plants. A grandfather in an old flat cap and olive-green short-sleeved shirt squats with small scissors, cutting scallions. Beside him, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, short-sleeve shirt), holds a small bunch of freshly cut scallions with soil still on the white roots. A sunflower grown to windowsill height with palm-sized leaves. A small watering can on the floor, bright summer light. No text, no letters, no words anywhere. 4:3 composition, fresh lively mood, high quality.
 ```
 
-### 26 · 毕业照：三十五个人（2026-06-10）
+### 25 · 毕业照：三十五个人（2026-06-10）
 
 - 画面：幼儿园院子里的合影现场，孩子们穿着宽大的黑色小学士服排成三排，米老师站在中间，摄影师在三脚架后面，方嘉桐在最边上抬头数人
 - 描述：幼儿园院子里的合影现场，阳光明亮。孩子们穿宽大的黑色小小学士服，戴着方形帽子，流苏垂在一边，排成三排站在台阶上。米老师站中间，穿米白开衫，笑得很开；娜塔莎老师在右侧，姜黄色开衫。前面架着三脚架相机和一块白色反光板，摄影师半蹲着。最左边的方嘉桐仰着头，嘴唇动着，像在数人数。
-- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-26.png
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-25.png
 
 ```text
 Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a group photo setup in a kindergarten courtyard, bright June sunlight. Chinese children in oversized black graduation gowns and square caps with tassels stand in three rows on low steps. In the front row, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin peeking out under her square cap, round face, big dark eyes), smiles brightly, her gown sleeves a little too long. A teacher with a high ponytail and cream cardigan stands in the middle, smiling widely; a foreign teacher in a mustard cardigan on the right. A camera on a tripod and a white reflector board in front, a photographer squatting. On the far left, a boy in a green gown tilts his head up, lips moving as if counting. Green trees and a slide in the background, summer leaves glowing. No text, no letters, no words anywhere. 4:3 composition, cheerful ceremonial mood, high quality.
+```
+
+### 26 · 端午：艾草、粽子和两只兔子（2026-06-19）
+
+- 画面：端午的厨房，奶奶坐在小凳上包粽子，桌上摆着泡好的糯米、红枣和一叠粽叶，佳宜举着自己包的歪粽子，窗边挂着艾草
+- 描述：端午上午的厨房，木桌上放着一只搪瓷盆，里面是泡得发亮的糯米，旁边一碗红枣、一叠洗净的粽叶和一卷棉线。奶奶坐在小凳上，花白短发，藏蓝开衫，手里正把粽叶折成漏斗。佳宜站着，举着一个歪歪的、用红线捆着的小粽子，鼻尖上沾了一粒米。门边挂着一束艾草和菖蒲，窗外的光很白。
+- 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-26.png
+
+```text
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese kitchen on Duanwu morning. On a wooden table: an enamel basin of glossy soaked glutinous rice, a bowl of red dates, a stack of washed bamboo leaves, a spool of cotton thread. A grandmother with short grey hair and a navy short-sleeved blouse sits on a low stool folding a leaf into a cone. A 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-green top), holds up a crooked little bundle tied with red thread, a grain of rice stuck on her nose. A bundle of mugwort and sweet flag hangs by the door, bright white window light. No text, no letters, no words anywhere. 4:3 composition, warm festive mood, high quality.
 ```
 
 ### 27 · 父亲节：爸爸的那一棒（2026-06-21）

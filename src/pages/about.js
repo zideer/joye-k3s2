@@ -135,7 +135,7 @@ export const aboutPage = {
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
               <h3>大班下学期</h3>
-              <p>故事从二月中的开学第一天开始，到七月初的暑假前结束。开学时，门边那张纸上写着一百三十个格子；接着是雨水、春分、清明、谷雨、立夏、端午、六一，最后是毕业照、夜宿幼儿园和毕业典礼。日期、天气和衣物尽量连续，上一件小事会在下一周留下痕迹。</p>
+              <p>故事从三月二日的开学第一天开始，到七月初的暑假前结束。开学时，门边那张纸上写着一百一十七个格子；接着是惊蛰、春分、清明、谷雨、立夏、六一、端午，最后是毕业照、夜宿幼儿园和毕业典礼。日期、天气和衣物尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clover')}</span>

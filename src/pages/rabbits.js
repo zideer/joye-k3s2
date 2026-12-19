@@ -86,7 +86,7 @@ const stopSection = (stop, index) => `
 const profile = [
   { label: '名字', value: '珍珠 · 奶茶', note: '一只米白，一只奶茶色，连起来就是“珍珠奶茶”' },
   { label: '品种', value: '侏儒兔', note: '耳朵短而圆，身子只有一只成人的手掌那么长' },
-  { label: '到家', value: '2 月 19 日', note: '妈妈说，这是佳宜的新年礼物' },
+  { label: '到家', value: '3 月 4 日', note: '妈妈说，这是佳宜的新年礼物' },
   { label: '喜欢', value: '提摩西草、纸盒、躲进小木屋', note: '还有傍晚在垫子上跳起来的那一下' },
   { label: '害怕', value: '大声、突然的手、陌生的味道', note: '害怕的时候会用后脚轻轻跺地' },
   { label: '学会的事', value: '从手心叼走草、听见名字转耳朵', note: '学了七天，一次比一次靠近' }
@@ -139,7 +139,7 @@ export const rabbitsPage = {
             <h1>它们叫珍珠和奶茶，<br />是我的新年礼物</h1>
             <p class="special-hero__lead">妈妈买回两只侏儒兔，一只米白，一只奶茶色，连在一起就是“珍珠奶茶”。它们只有一只手掌那么长，耳朵短而圆，害怕的时候会用后脚轻轻跺地。这个春天，佳宜学会了换水、添草、放轻脚步，也学会了为一个很小的生命担心。</p>
             <div class="special-hero__meta">
-              <span>${icon('sun')} 2 月 19 日到家</span>
+              <span>${icon('sun')} 3 月 4 日到家</span>
               <span>${icon('book')} 侏儒兔 · 两只</span>
               <span>${icon('heart')} 于家的小成员</span>
             </div>
@@ -175,7 +175,7 @@ export const rabbitsPage = {
           </ul>
           <div class="reunion-note__links">
             <a class="text-link" href="#/stories/20">读《珍珠生病了》 ${icon('arrowRight')}</a>
-            <a class="text-link" href="#/stories/3">读《兔子不吃胡萝卜》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/5">读《兔子不吃胡萝卜》 ${icon('arrowRight')}</a>
           </div>
         </section>
 

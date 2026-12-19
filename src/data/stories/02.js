@@ -1,7 +1,7 @@
 export default {
   id: 2,
   title: '珍珠和奶茶',
-  date: '2026-02-19',
+  date: '2026-03-04',
   age: '5 岁 7 个月',
   chapter: 1,
   category: 'pets',

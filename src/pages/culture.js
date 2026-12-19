@@ -47,7 +47,7 @@ const crafts = [
     title: '一束艾草，三只漏米的粽子',
     image: 'images/scenes/duanwu.webp',
     alt: '端午的厨房，奶奶在包粽子，桌上摆着泡好的糯米、红枣和青绿的粽叶，两只小兔子在笼子里探头',
-    stories: [24],
+    stories: [26],
     lead: '端午前几天，门口就挂上了一束艾草。走过去的时候，衣袖会带起一阵苦苦的、清清凉凉的香。',
     paragraphs: [
       '粽叶要提前泡软，泡到能弯起来不裂。奶奶把两片叶子叠在一起，卷成一个尖尖的漏斗，装米、放枣，再把上面的叶子折下来盖住，用棉线一圈一圈扎紧。她包得很快，一分钟一个，棱角分明。',
@@ -94,7 +94,7 @@ const craftSection = (craft, index) => `
 
 const solarSection = () => {
   const terms = [
-    { id: 4, name: '雨水', text: '雨下了一整夜，第二天墙上爬上来一只蜗牛。它走得慢，可它一直在走。' },
+    { id: 3, name: '惊蛰', text: '半夜第一声雷滚过屋顶，把睡了一整个冬天的小虫叫醒。早上，蚯蚓爬到了路上。' },
     { id: 9, name: '春分', text: '白天和黑夜一样长。爷爷在砖地上立鸡蛋，鸡蛋站住了，影子是四十六厘米。' },
     { id: 15, name: '谷雨', text: '雨生百谷。爷爷在阳台种下三颗向日葵种子，说“种下去的东西，都会替你记得时间”。' },
     { id: 21, name: '小满', text: '麦子的颗粒开始饱满，但还没有熟透。爷爷说，小满就是“差一点点”，差一点点也很好。' },
@@ -126,7 +126,7 @@ const solarSection = () => {
 };
 
 const relatedStories = () => {
-  const ids = [12, 18, 24, 9, 15];
+  const ids = [12, 18, 26, 9, 15];
   return `
     <section class="section related-stories">
       <div class="section-heading section-heading--split">
@@ -146,7 +146,7 @@ const relatedStories = () => {
 export const culturePage = {
   title: '传统文化专题',
   description:
-    '清明青团、立夏称人斗蛋、端午艾草粽子，还有雨水到夏至的五个节气：大班下学期的传统文化小专题，记录佳宜和大一班的朋友们怎样看、怎样做、怎样安全地参与。',
+    '清明青团、立夏称人斗蛋、端午艾草粽子，还有从惊蛰到夏至的五个节气：大班下学期的传统文化小专题，记录佳宜和大一班的朋友们怎样看、怎样做、怎样安全地参与。',
   render: () => `
     <div class="page page--culture">
       <section class="special-hero special-hero--culture">
@@ -173,7 +173,7 @@ export const culturePage = {
       <div class="page-shell page-shell--narrow">
         <section class="special-intro">
           <p class="special-intro__lead">传统文化不一定在很远的地方。它可能在奶奶的案板上，在柜子顶上那杆老秤上，也在门口一束被风吹动的艾草里。</p>
-          <p>这个专题把第 4、9、12、15、18、21、24、28 篇放在一起，记录大一班怎样过清明、立夏和端午，也怎样跟着爷爷的小本子，从雨水一直走到夏至。每一件事都保留了小朋友能做的部分，也划清了必须由大人来做的边界。</p>
+          <p>这个专题把第 3、9、12、15、18、21、26、28 篇放在一起，记录大一班怎样过清明、立夏和端午，也怎样跟着爷爷的小本子，从惊蛰一直走到夏至。每一件事都保留了小朋友能做的部分，也划清了必须由大人来做的边界。</p>
         </section>
 
         ${crafts.map((craft, index) => craftSection(craft, index)).join('')}

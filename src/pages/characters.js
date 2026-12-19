@@ -146,7 +146,7 @@ export const charactersPage = {
               </a>
               <p>她走路慢慢的，笑起来声音很亮，喜欢和小朋友一起坐在地板上。春天她教大家说 rabbit，念的时候把手放在头顶当耳朵。毕业那天她唱中文歌，把“凤凰花”唱成了“凤凰发”，孩子们笑得直不起腰，她也跟着笑。</p>
             </div>
-            <a class="text-link" href="#/stories/4">读《雨水：墙上的蜗牛》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/4">读《春雨：墙上的蜗牛》 ${icon('arrowRight')}</a>
           </div>
         </section>
 

@@ -56,9 +56,9 @@ const semesterIntro = () => `
   <section class="section semester-intro" id="semester">
     <p class="eyebrow"><span class="eyebrow__line"></span>这个学期</p>
     <h2>从“珍珠和奶茶”，到“毕业那天”</h2>
-    <p class="semester-intro__lead">2 月 17 日到 7 月 9 日。开学时，教室门口贴着一张写满格子的纸；毕业那天，那张纸上的格子已经全被划掉了。中间隔着的，是 35 个普通又不太普通的日子——两只兔子、一场春游、一次毕业典礼，还有一首歌。</p>
+    <p class="semester-intro__lead">3 月 2 日到 7 月 9 日。开学时，教室门口贴着一张写满格子的纸；毕业那天，那张纸上的格子已经全被划掉了。中间隔着的，是 35 个普通又不太普通的日子——两只兔子、一场春游、一次毕业典礼，还有一首歌。</p>
     <div class="semester-intro__meta">
-      <div><span>时间</span><p>2 月 — 7 月</p></div>
+      <div><span>时间</span><p>3 月 — 7 月</p></div>
       <div><span>年龄</span><p>5 岁 7 个月 → 5 岁 11 个月</p></div>
       <div><span>家里的变化</span><p>珍珠和奶茶来了 · 我长大了一点点</p></div>
       <div><span>大事件</span><p>参观小学 · 最后一次运动会 · 毕业典礼</p></div>
@@ -202,7 +202,7 @@ const teacherSection = () => {
             <span class="tag" style="--tag-color:${natasha.color};--tag-soft:${natasha.soft}">外教老师</span>
             <h3>娜塔莎老师</h3>
             <p>${escapeHTML(natasha.description)}</p>
-            <a class="text-link" href="#/stories/4">读《雨水：墙上的蜗牛》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/4">读《春雨：墙上的蜗牛》 ${icon('arrowRight')}</a>
           </div>
         </article>
       </div>
@@ -280,7 +280,7 @@ const storyEntrance = () => `
     <div class="section-heading section-heading--split">
       <div>
         <p class="eyebrow"><span class="eyebrow__line"></span>35 篇小日记</p>
-        <h2>从开学那句“还有一百三十天”，到毕业那天的最后一首歌</h2>
+        <h2>从开学那句“还有一百一十七天”，到毕业那天的最后一首歌</h2>
         <p>两只兔子、一张倒计时、一趟春游、一场毕业典礼。每一个小格子，都是一天。</p>
       </div>
       <a class="text-link" href="#/stories">进入全部故事 ${icon('arrowRight')}</a>
@@ -360,8 +360,8 @@ const graduationFeature = () => `
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('clock')} 毕业倒计时</span>
-          <h3>还有一百三十天</h3>
-          <p>开学那天，米老师在门边贴了一张纸，上面写着一百三十个格子。一天划掉一格，谁都可以划，但一天只能划一格。方嘉桐数了三遍，确认一格也没多；划到最后几格时，全班都不太舍得下手。</p>
+          <h3>还有一百一十七天</h3>
+          <p>开学那天，米老师在门边贴了一张纸，上面写着一百一十七个格子。一天划掉一格，谁都可以划，但一天只能划一格。方嘉桐数了三遍，确认一格也没多；划到最后几格时，全班都不太舍得下手。</p>
           <a class="text-link" href="#/stories/1">读《开学第一天，倒计时开始》 ${icon('arrowRight')}</a>
         </div>
       </article>
@@ -434,7 +434,7 @@ const cultureFeature = () => {
       kicker: '端午',
       title: '两只兔子闻艾草',
       text: '奶茶把鼻子凑到艾草上，打了个很小的喷嚏；珍珠往后一退，撞到了笼子。',
-      href: '#/stories/24'
+      href: '#/stories/26'
     }
   ];
   return `
@@ -468,8 +468,8 @@ const cultureFeature = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2026-02-17', title: '开学第一天，倒计时开始', text: '门边多了一张纸，上面写着一百三十个格子。', href: '#/stories/1' },
-    { date: '2026-02-19', title: '珍珠和奶茶', text: '一只米白，一只奶茶色，连起来就是珍珠奶茶。', href: '#/stories/2' },
+    { date: '2026-03-02', title: '开学第一天，倒计时开始', text: '门边多了一张纸，上面写着一百一十七个格子。', href: '#/stories/1' },
+    { date: '2026-03-04', title: '珍珠和奶茶', text: '一只米白，一只奶茶色，连起来就是珍珠奶茶。', href: '#/stories/2' },
     { date: '2026-03-20', title: '春分：白天和黑夜握手', text: '鸡蛋立住了，影子是四十六厘米。', href: '#/stories/9' },
     { date: '2026-03-26', title: '参观小学', text: '操场大得像一片海，铃声一响，所有门都开了。', href: '#/stories/10' },
     { date: '2026-04-05', title: '清明：青团、风筝和一场小雨', text: '爷爷说，清明总要下雨，替人把想念洗一洗。', href: '#/stories/12' },

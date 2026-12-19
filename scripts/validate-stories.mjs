@@ -125,8 +125,8 @@ if (stories[0] && (!firstText.includes('大班') || !firstText.includes('米老�
 }
 
 const lastText = (stories[stories.length - 1]?.body || []).join('');
-if (stories.length === 35 && !(stories[34]?.title || '').includes('五岁')) {
-  console.log('\n提示：第 35 篇建议落在五岁生日前夜。');
+if (stories.length === 35 && !(stories[34]?.title || '').includes('六岁')) {
+  console.log('\n提示：第 35 篇建议落在六岁生日前夜。');
 }
 
 for (let index = 1; index < dates.length; index += 1) {
